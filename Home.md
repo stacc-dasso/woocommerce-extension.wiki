@@ -1,6 +1,6 @@
 # Iteration 1
 * [Project Vision](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-Vision)
-* Functional Requirements
+* [Functional Requirements](https://github.com/stacc-dasso/woocommerce-extension/wiki/Functional-Requirements)
 * Non-Functional Requirements
 * Project Plan
 * Issue Tracker

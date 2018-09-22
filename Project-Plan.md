@@ -30,14 +30,14 @@ We all agree that the solution works and is acceptable and the customer has acce
 
 ## Scope
 													
-<Setting up tasks>
-<Testing tasks>
-Access and log mouseclick events.
-Access add-to-cart events.
-Access product view events.
-Access purchase events.
-Access search events.
-Access recommendation events.
-Send events to the STACC API endpoints using the correct format
-Implement the extension side of synchronization of a store’s products to STACC’s database
-Display the recommendations received from STACC’s API
+* Setting up tasks  
+* Testing tasks  
+* Access and log mouseclick events.
+* Access add-to-cart events.
+* Access product view events.
+* Access purchase events.
+* Access search events.
+* Access recommendation events.
+* Send events to the STACC API endpoints using the correct format
+* Implement the extension side of synchronization of a store’s products to STACC’s database
+* Display the recommendations received from STACC’s API

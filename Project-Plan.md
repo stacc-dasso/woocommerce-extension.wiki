@@ -1,0 +1,43 @@
+## Roles in project
+Hannes - Team leader. Responsibility: Front end
+Lauri - Responsibility: Back end
+Stiivo - Responsibility: Testing. Support for back end
+Martin - Responsibility: Documentation. Support for back end and testing
+
+## Communication means
+* At least a biweekly meeting with the customer, more often if necessary. 
+* Slack
+* Discord
+* E-mail
+
+## Work process
+### How and using what materials the customer is going to understand what you are going to build
+We will be discussing the project plan with the customer, they’ll also have access to our repository and during the biweekly meetings we will showcase and discuss what have we built and what are we working on.
+
+### How do you determine that the customer is accepting your solution proposal
+Through feedback from the customer, from either online or in-person meetings. If the customer supports our proposal, we consider it as accepted.
+
+### How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)
+Tasks will be assigned by the team leader. Back end tasks will be mainly for Lauri, Stiivo and Martin. Hannes will look after the front end tasks, with Stiivo and Martin helping as needed. Initial development of a feature  will be done in a new local branch. Once the developer wishes to merge their code into the dev branch, they will do a pull request. After this, the code will be reviewed by a team member and if approved, the code will be merged with the dev branch. Once the feautre has been tested and is considered “done”, it will be merged with the master branch.
+When do you consider something ready to be published to the customer for review
+As the customer will have access to our repository, they can review our work at any time. But when we are showcasing the features we have developed to the customer, we expect the feature to have at least one test on it and have another member of the team review the code. <Kas verify ja validationi kohta ka midagi?>
+
+
+### How do you gather feedback from the customer and/or end users.
+For the customer, we communicate online through Slack and Discord and have biweekly meetings where we show our work and ask for feedback. <vb end useritega mingi nö demo? kus laseme lambistel seda asja mock serveri peal testida vms>
+What is the definition of DONE on a task 
+We all agree that the solution works and is acceptable and the customer has accepted it. 
+
+## Scope
+													
+<Setting up tasks>
+<Testing tasks>
+Access and log mouseclick events.
+Access add-to-cart events.
+Access product view events.
+Access purchase events.
+Access search events.
+Access recommendation events.
+Send events to the STACC API endpoints using the correct format
+Implement the extension side of synchronization of a store’s products to STACC’s database
+Display the recommendations received from STACC’s API

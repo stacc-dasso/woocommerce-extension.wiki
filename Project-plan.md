@@ -1,5 +1,6 @@
 ## Roles in project
-* Lauri Leiten - Team lead
+* Lauri Leiten
+  * Team lead
   * Back end 
 * Hannes Saariste
   * Front end

@@ -32,11 +32,13 @@ We all agree that the solution works and is acceptable and the customer has acce
 ### Iteration 1
 * Project vision (Stiivo, 2h)
 * Functional Requirements (Everyone, 4h)
-* Non-Functional Requirements (Everyone, 4h)
+* Non-Functional Requirements (Martin, 4h)
 * Project plan (Everyone, 15h)
+  * Work process (Hannes, 5h)
+  * Scope (Lauri, 3h)
 * Collaboration Infrastructure - VCS (Lauri, 1h)
 * Collaboration Infrastructure - Wiki (Stiivo, 1h)
-* Collaboration Infrastructure - Issue Tracker (Hannes, 1h)
+* Collaboration Infrastructure - Issue Tracker (Lauri, 1h)
 ### Iteration 2
 * Front end
   * 

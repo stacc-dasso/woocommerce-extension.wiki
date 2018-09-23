@@ -8,9 +8,6 @@
 ### Usability
 * A web store administrator shall be able to establish a link to the STACC recommender system in less than 1 hour.
 
-### Adaptability
-* Recommender boxes shall be viewable in different screen sizes ranging from a 4 inch smartphone with a screen resolution of 384x640 to a 50 inch screen with a resolution of 3840x2160.
-
 ### Fault tolerance
 * The extension shall not change the look of the web store if it is unable to fetch recommendations for the user.
 * The extension shall perform tasks asynchronously to minimize its impact on loading times.
@@ -18,6 +15,7 @@
 
 ### Compatibility
 * Recommender boxes shall work on Firefox version 40.0 and above, Google Chrome version 40.0 and above.
+* Recommender boxes shall be viewable in different screen sizes ranging from a 4 inch smartphone with a screen resolution of 384x640 to a 50 inch screen with a resolution of 3840x2160.
 
 ### Documentation
 * The project shall have documentation that meets WordPress documentation standards.

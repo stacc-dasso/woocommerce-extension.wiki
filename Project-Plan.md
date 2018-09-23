@@ -51,8 +51,8 @@ We all agree that the solution works and is acceptable and the customer has acce
   * [Scope](https://github.com/stacc-dasso/woocommerce-extension/issues/5) (Lauri, 5h)
 * Collaboration Infrastructure - VCS (1h total)
   * Setting up VCS (Lauri, 15 minutes)
-  * Basic Wordpress plugin structure (Lauri, 30 minutes)
-  * Informative README (Lauri, 15 minutes)
+  * [Basic Wordpress plugin structure](https://github.com/stacc-dasso/woocommerce-extension/issues/6) (Lauri, 30 minutes)
+  * [Informative README](https://github.com/stacc-dasso/woocommerce-extension/issues/7) (Lauri, 15 minutes)
 * Collaboration Infrastructure - Wiki (Stiivo, 1h)
 * Collaboration Infrastructure - Issue Tracker (Lauri, 1h)
 ### Iteration 2

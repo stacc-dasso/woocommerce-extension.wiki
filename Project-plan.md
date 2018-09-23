@@ -79,21 +79,28 @@ A task is done when it reaches the development branch and the customer has revie
 * Unit tests (Everyone, 5h each)
 ## The iteration tasks below are estimates and that's why we haven't created any corresponding issues
 ### Iteration 3
-* Front end
-  * Recommendation widget
-* Back end
-  * Recommendation widget
-    * Widget placement
-    * Widget settings
-    * Fetching recommendations from the API connection framework
-  * Logging (errors, warnings and syncing information)
-  * API
-    * Sending events to the API
-    * Syncing store's inventory
-    * Sending logs through the API
-    * Fetching recommended products for a user
+* Meetings with the client (Everyone, 2h each)
+* Front end (15h total)
+  * Recommendation widget (Hannes, 15h)
+* Back end (135h total)
+  * Recommendation widget (50h total)
+    * Widget placement (Martin, 15h)
+    * Widget settings (Martin, 15h)
+    * Fetching recommendations from the API connection framework (Hannes, 15h)
+  * Logging (errors, warnings and syncing information) (Hannes, 15h)
+  * API (70h total)
+    * Sending events to the API (Lauri, 20h)
+    * Syncing store's inventory (Stiivo, 15h)
+    * Sending logs through the API (Stiivo, 15h)
+    * Fetching recommended products for a user (Lauri, 20h)
 * Comprehensive testing
   * Unit tests
   * Selenium tests
+* Documentation
+  * Checking that everything is commented per standards (Martin, 15h)
 ### Iteration 4
-* Internal accceptance testing							
+* Meetings with the client (Everyone, 2h each)
+* Internal accceptance testing (Everyone, 15h each)
+* Comprehensive testing
+  * Unit tests
+  * Selenium tests					

@@ -7,3 +7,4 @@
 7. A web store administrator shall be able to establish a link to the STACC recommender system in less than 1 hour.
 8. The extension shall not change the look of the web store if no recommendations are available.
 9. The extension shall perform tasks asynchronously.
+10. The recommender box shall be customizable via css.

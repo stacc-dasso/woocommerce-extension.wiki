@@ -96,8 +96,8 @@ A task is done when it reaches the development branch and the customer has revie
 * Comprehensive testing
   * Unit tests
   * Selenium tests
-* Documentation
-  * Checking that everything is commented per standards (Martin, 15h)
+* Documentation (15h total)
+  * Checking that everything is documented per standards (Martin, 15h)
 ### Iteration 4
 * Meetings with the client (Everyone, 2h each)
 * Internal accceptance testing (Everyone, 15h each)

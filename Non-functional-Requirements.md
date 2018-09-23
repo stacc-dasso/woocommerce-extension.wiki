@@ -1,5 +1,5 @@
 ### Scalability
-* For web stores containing less than 500 product types, syncing shall be done in less than 10 seconds. (lihtsalt mingi estimate)
+* For web stores containing less than 500 product types, syncing shall be done in less than 10 seconds.
 * It shall take no more than 10 seconds to process a shopping cart containing 500 different product types.
 * The syncing of the inventory shall be done in batches of 250 products to keep memory usage low when syncing products from larger web stores.
 

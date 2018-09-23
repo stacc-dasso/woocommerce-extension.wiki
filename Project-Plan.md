@@ -49,6 +49,8 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Collaboration Infrastructure - Issue Tracker (Lauri, 1h)
 ### Iteration 2
 * Meetings with client (Everyone, 4h each)
+* Continuous Integration (Martin, 5h)
+* Detailed requirements (Stiivo, 8h)
 * Front end (10h total)
   * UI mockup (Hannes, 10h)
 * Back end (85h total)
@@ -67,12 +69,6 @@ We all agree that the solution works and is acceptable and the customer has acce
 ### Iteration 4									
 * Setting up tasks  
 * Testing tasks  er
-* Access and log mouseclick events.
-* Access add-to-cart events.
-* Access product view events.
-* Access purchase events.
-* Access search events.
-* Access recommendation events.
 * Send events to the STACC API endpoints using the correct format
 * Implement the extension side of synchronization of a store’s products to STACC’s database
 * Display the recommendations received from STACC’s API

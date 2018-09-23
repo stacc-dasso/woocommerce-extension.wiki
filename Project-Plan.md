@@ -73,9 +73,11 @@ We all agree that the solution works and is acceptable and the customer has acce
 ### Iteration 3
 * Front end
   * Admin panel
-  * Recommendation widget design
+  * Recommendation widget
 * Back end
   * Admin panel
+    * Extension settings
+    * Extension information
   * Recommendation widget
     * Widget placement
     * Widget settings

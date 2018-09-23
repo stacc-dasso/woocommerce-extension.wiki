@@ -27,7 +27,7 @@
 * If instead of clicking on one of the recommended items, the user clicks on an unrelated product in the store, that information is still sent to STACC and a new recommendation box generated in product view.
 * If instead of going straight to checkout after selecting an item, the user continues to browse items, events are still sent to STACC and new recommendation boxes generated.
 
-Related issues: https://github.com/stacc-dasso/woocommerce-extension/issues?utf8=%E2%9C%93&q=label%3AUC1+
+[Related issues](https://github.com/stacc-dasso/woocommerce-extension/issues?utf8=%E2%9C%93&q=label%3AUC1+)
 
 ## Use Case 2 - Linking a web store to the STACC recommender system
 
@@ -53,4 +53,4 @@ Related issues: https://github.com/stacc-dasso/woocommerce-extension/issues?utf8
 * If invalid credentials are provided, both fields are cleared and the user is informed.
 * If unable to reach STACC's API after successfully verifying shop ID and API key, the user is informed and a new attempt is made every 30 seconds.
 
-Related issues: https://github.com/stacc-dasso/woocommerce-extension/issues?utf8=%E2%9C%93&q=label%3AUC2+
+[Related issues](https://github.com/stacc-dasso/woocommerce-extension/issues?utf8=%E2%9C%93&q=label%3AUC2+)

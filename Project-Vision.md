@@ -1,8 +1,8 @@
-# Why the system will be built? 
+# Why will the system be built? 
 It is important for web stores to recommend relevant products to their users to increase the amount of products sold. On the other hand, this also makes shopping more convenient for customers as they will find new products they might want. Currently, STACC can only provide this solution to clients using Magento web-stores using a specialized extension for communications between the web-environment and the recommendation system. With the help of this WooCommerce extension, STACC hopes to reach more web stores by offering their recommender service to stores using Wordpress + WooCommerce.
 
 # Who is going to use the system? 
-* STACC, for training it's recommendation model and making it more marketable
+* STACC, for training its recommendation model and making it more marketable
 * Web stores using WordPress + WooCommerce, for increasing sales
 * Customers of the web stores, to find products they might've not found otherwise
 

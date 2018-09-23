@@ -73,10 +73,9 @@ A task is done when it reaches the development branch and the customer has revie
     * [Access and process product view events](https://github.com/stacc-dasso/woocommerce-extension/issues/17) (Martin, 8h)
     * [Access and process purchase events](https://github.com/stacc-dasso/woocommerce-extension/issues/18) (Martin, 8h)
     * [Access and process search events](https://github.com/stacc-dasso/woocommerce-extension/issues/19) (Martin, 8h)
-    * [Access and process recommendation events](https://github.com/stacc-dasso/woocommerce-extension/issues/20) (Martin, 8h)
   * API (30h total)
-    * [Framework for connecting to the API](https://github.com/stacc-dasso/woocommerce-extension/issues/21) (Lauri, 20h)
-    * [Request API status from the API](https://github.com/stacc-dasso/woocommerce-extension/issues/22) (Stiivo, 10h)
+    * [Framework for connecting to the API](https://github.com/stacc-dasso/woocommerce-extension/issues/20) (Lauri, 20h)
+    * [Request API status from the API](https://github.com/stacc-dasso/woocommerce-extension/issues/21) (Stiivo, 10h)
 * Unit tests (Everyone, 5h each)
 ## The iteration tasks below are estimates and that's why we haven't created any corresponding issues
 ### Iteration 3

@@ -76,7 +76,6 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Unit tests (Everyone, 5h each)
 ### Iteration 3
 * Front end
-  * Admin panel
   * Recommendation widget
 * Back end
   * Recommendation widget

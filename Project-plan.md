@@ -45,7 +45,7 @@ A task is done when it reaches the development branch and the customer has revie
 ### Iteration 1
 * Meetings with the client (Everyone, 4h each)
 * [Project vision](https://github.com/stacc-dasso/woocommerce-extension/issues/1) (Stiivo, 2h)
-* [Functional requirements](https://github.com/stacc-dasso/woocommerce-extension/issues/2) (Stiivo and Martin, 4h)
+* [Functional requirements](https://github.com/stacc-dasso/woocommerce-extension/issues/2) (Stiivo and Martin, 4h each)
 * [Use Cases](https://github.com/stacc-dasso/woocommerce-extension/issues/23) (Martin, 1h)
 * [Non-functional requirements](https://github.com/stacc-dasso/woocommerce-extension/issues/3) (Martin, 4h)
 * Project plan (Everyone, 10h total)

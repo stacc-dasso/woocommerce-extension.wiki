@@ -1,4 +1,4 @@
-1. The extension shall access user events (mouseclicks, add-to-cart, purchase, product view, search).
+1. The extension shall access user events (mouse clicks, add-to-cart, purchase, product view, search).
 2. The extension shall display recommended products in web stores using WordPress widget system.
 3. The extension shall communicate with STACC’s API.
 4. The extension shall sync the available products (quantity as meta-info) in batches of 250 product types nightly with STACC’s central server.

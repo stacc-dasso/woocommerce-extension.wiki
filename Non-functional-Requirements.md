@@ -24,7 +24,7 @@
 ### Development standards
 * The project shall meet PHP 7.1 Wordpress 4.9.8 coding standards.
 
-### Development environments
+### Development technologies
 * PHP
 * HTML
 * CSS

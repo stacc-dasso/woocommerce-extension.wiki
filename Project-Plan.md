@@ -54,18 +54,22 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Collaboration Infrastructure - Issue Tracker (Lauri, 1h)
 ### Iteration 2
 * Meetings with the client (Everyone, 4h each)
-* Continuous Integration (Martin, 5h)
+* Continuous Integration (Hannes, 5h)
 * Detailed requirements (Stiivo, 8h)
-* Front end (10h total)
+* Front end (15h total)
   * UI mockup (Hannes, 10h)
-* Back end (85h total)
+  * Admin panel (Hannes, 5h)
+* Back end (100h total)
   * Wordpress plugin base (Lauri, 15h)
+  * Admin panel (15h total)
+     * Extension settings (Stiivo, 10h)
+     * Extension information (Hannes, 5h)
   * Events (40h total)
     * Access and process add-to-cart events. (Martin, 8h)
     * Access and process product view events. (Martin, 8h)
     * Access and process purchase events. (Martin, 8h)
-    * Access and process search events. (Hannes, 8h)
-    * Access and process recommendation events. (Stiivo, 8h)
+    * Access and process search events. (Martin, 8h)
+    * Access and process recommendation events. (Martin, 8h)
   * API (30h total)
     * Framework for connecting to API (Lauri, 20h)
     * Request API status from API (Stiivo, 10h)
@@ -75,9 +79,6 @@ We all agree that the solution works and is acceptable and the customer has acce
   * Admin panel
   * Recommendation widget
 * Back end
-  * Admin panel
-    * Extension settings
-    * Extension information
   * Recommendation widget
     * Widget placement
     * Widget settings

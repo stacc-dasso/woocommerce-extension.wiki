@@ -1,3 +1,7 @@
+# Kohalolijad
+Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masin, Raul Muser
+
+
 # Notes from the first meeting with STACC
 
 - Vaja sündmused mida klient teeb, seejärel soovitab tooteid.

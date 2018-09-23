@@ -8,9 +8,9 @@
 * A web store administrator shall be able to establish a link to the STACC recommender system in less than 1 hour.
 
 ### Fault tolerance
+* The extension shall not affect the rest of the web store upon encountering a problem. 
 * The extension shall not change the look of the web store if it is unable to fetch recommendations for the user.
 * The extension shall perform tasks asynchronously to minimize its impact on loading times.
-* The extension shall not affect the rest of the web store upon encountering a problem. 
 
 ### Compatibility
 * Recommender boxes shall work on Firefox version 40.0 and above, Google Chrome version 40.0 and above.

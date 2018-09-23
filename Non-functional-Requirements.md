@@ -8,7 +8,7 @@
 
 ### Fault tolerance
 * The extension shall not affect the rest of the web store upon encountering a problem. 
-* The extension shall not change the look of the web store if it is unable to fetch recommendations for the user.
+* The extension shall not change the look of the web store if it is unable to fetch recommendations for the user (no unnecessary empty box).
 * The extension shall perform tasks asynchronously to minimize its impact on loading times.
 
 ### Compatibility

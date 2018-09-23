@@ -4,7 +4,7 @@
 * Hannes Saariste
   * Front end
   * Help with back end
-* Stiivo Siider Responsibility: Testing. Support for back end  
+* Stiivo Siider
   * Testing
   * Help with back end
 * Martin Jürgel 

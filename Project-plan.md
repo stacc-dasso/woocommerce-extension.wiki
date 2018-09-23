@@ -79,7 +79,7 @@ A task is done when it reaches the development branch and the customer has revie
     * [Request API status from the API](https://github.com/stacc-dasso/woocommerce-extension/issues/21) (Stiivo, 10h)
 * [Release notes for Iteration 2](https://github.com/stacc-dasso/woocommerce-extension/issues/22) (Hannes, 1h)
 * Unit tests (Everyone, 5h each)
-## The iteration tasks below are not complete and some are missing their estimates. The ones with issues attached are final.
+## The tasks below are not final.
 ### Iteration 3
 * Meetings with the client (Everyone, 2h each)
 * Front end (15h total)

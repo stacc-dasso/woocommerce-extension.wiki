@@ -71,9 +71,22 @@ We all agree that the solution works and is acceptable and the customer has acce
     * Request API status from API (Stiivo, 10h)
 
 ### Iteration 3
+* Front end
+  * Admin panel
+  * Recommendation widget design
+* Back end
+  * Admin panel
+  * Recommendation widget
+    * Widget placement
+    * Widget settings
+    * Fetching recommendations from the API connection framework
+  * Logging (errors, warnings and syncing information)
+  * API
+    * Sending events to the API
+    * Syncing store's inventory
+    * Sending logs through the API
+    * Fetching recommended products for a user
+* Comprehensive testing
+  * Unit tests
+  * Selenium tests
 ### Iteration 4									
-* Setting up tasks  
-* Testing tasks  er
-* Send events to the STACC API endpoints using the correct format
-* Implement the extension side of synchronization of a store’s products to STACC’s database
-* Display the recommendations received from STACC’s API

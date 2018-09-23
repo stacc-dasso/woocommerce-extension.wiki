@@ -6,3 +6,4 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * [Non-functional Requirements](https://github.com/stacc-dasso/woocommerce-extension/wiki/Non-Functional-Requirements)
 * [Project Plan](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-Plan)
 * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
+* [Use Cases](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases)

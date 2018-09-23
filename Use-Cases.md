@@ -19,6 +19,6 @@
 9. The user proceeds to add the product to their shopping cart.
 10. The extension catches the add-to-cart event and informs the STACC recommender system.
 11. The user proceeds to checkout.
-12. A recommendation box with the same recommendations generated based on the user's shopping cart is displayed on the checkout page.
+12. A recommendation box with recommendations based on the user's shopping cart is displayed on the checkout page.
 13. The user pays for the item.
 14. The purchase event is caught and sent to STACC.

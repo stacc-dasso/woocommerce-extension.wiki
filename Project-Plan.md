@@ -30,6 +30,13 @@ We all agree that the solution works and is acceptable and the customer has acce
 
 ## Scope
 ### Iteration 1
+* Project vision
+* Functional Requirements
+* Non-Functional Requirements
+* Project plan
+* Collaboration Infrastructure - VCS
+* Collaboration Infrastructure - Wiki
+* Collaboration Infrastructure - Issue Tracker
 ### Iteration 2
 ### Iteration 3
 ### Iteration 4									

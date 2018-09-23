@@ -1,14 +1,18 @@
-### Extension
+### Setting Up
 1. The extension shall show a message to the user upon successful installation.  
 1. As a web store admin, I shall be able to establish a link to STACC’s recommender system from an admin panel by specifying an API key and shop ID.
-1. The extension shall access user events (mouse clicks (product view), add-to-cart, purchase, search).
-1. The extension shall display recommended products in web stores using WordPress widget system.
-1. The extension shall log errors, warnings and syncing information.
+1. The extension shall be able to communicate with STACC’s API.
 
-### API communication
-1. The extension shall communicate with STACC’s API.
+### Processing User Events
+1. The extension shall access user events (mouse clicks (product view), add-to-cart, purchase, search).
 1. The extension shall send user events (mouse clicks, add-to-cart, purchase, product view, search) through STACC's API.
+
+### Recommendations
 1. The extension shall fetch recommended products for a user through STACC's API.
+1. The extension shall display recommended products in web stores using WordPress widget system.
+
+### Syncing and Logging
 1. The extension shall sync the available products (quantity as meta-info) through STACC’s API at midnight every day.
+1. The extension shall log errors, warnings and syncing information.
 1. The extension shall push logs through STACC's API at midnight every day, so STACC can have an overview of possible problems.
 

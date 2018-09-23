@@ -29,7 +29,10 @@ For the customer, we communicate online through Slack and Discord and have biwee
 We all agree that the solution works and is acceptable and the customer has accepted it. 
 
 ## Scope
-													
+### Iteration 1
+### Iteration 2
+### Iteration 3
+### Iteration 4									
 * Setting up tasks  
 * Testing tasks  
 * Access and log mouseclick events.

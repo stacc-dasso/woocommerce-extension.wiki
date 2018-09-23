@@ -10,5 +10,5 @@
 1. The extension shall send user events (mouse clicks, add-to-cart, purchase, product view, search) through STACC's API.
 1. The extension shall fetch recommended products for a user through STACC's API.
 1. The extension shall sync the available products (quantity as meta-info) through STACC’s API at midnight every day.
-1. The extension shall push logs through STACC's API at midnight every day.
+1. The extension shall push logs through STACC's API at midnight every day, so STACC can have an overview of possible problems.
 

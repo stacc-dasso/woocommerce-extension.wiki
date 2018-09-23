@@ -25,7 +25,12 @@ We will be discussing the project plan with the customer, they’ll also have ac
 Through feedback from the customer, from either online or in-person meetings. If the customer supports our proposal, we consider it as accepted.
 
 ### How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)
-Tasks will be assigned by the team leader. Back end tasks will be mainly for Lauri, Stiivo and Martin. Hannes will look after the front end tasks, with Stiivo and Martin helping as needed. Initial development of a feature  will be done in a new local branch. Once the developer wishes to merge their code into the dev branch, they will do a pull request. After this, the code will be reviewed by a team member and if approved, the code will be merged with the dev branch. Once the feautre has been tested and is considered “done”, it will be merged with the master branch.
+Tasks will be assigned by the team leader. Back end tasks will be mainly for Lauri, Stiivo and Martin. Hannes will look after the front end tasks, with Stiivo and Martin helping as needed. Progress will be documented and all challenges encountered along the way written down in the wiki as per the client's request.
+
+Initial development of a feature will be done in a new local branch. Unit tests for all new features will be written by the developer in charge of writing the feature. Once the developer wishes to merge their code into the dev branch, they will do a pull request. After this, the code will be reviewed by a team viewer and if approved, the code will be merged with the dev branch. At this point, the feature is considered "done" and ready to be demonstrated to the customer.
+
+The dev branch will be merged with the master branch every time a milestone is reached - in our case, at the end of every iteration. Before merging, all team members must have looked at the code and given their approval.
+
 ### When do you consider something ready to be published to the customer for review
 As the customer will have access to our repository, they can review our work at any time. But when we are showcasing the features we have developed to the customer, we expect the feature to have at least one test on it and have another member of the team review the code.
 

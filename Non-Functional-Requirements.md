@@ -13,7 +13,7 @@
 
 ### Fault tolerance
 * The extension shall not change the look of the web store if no recommendations are available.
-* The extension shall perform tasks asynchronously.
+* The extension shall perform tasks asynchronously to minimize its impact on loading times.
 * The extension shall not affect the rest of the web store upon encountering a problem. 
 
 ### Compatibility

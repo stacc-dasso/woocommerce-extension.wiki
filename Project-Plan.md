@@ -43,12 +43,12 @@ We all agree that the solution works and is acceptable and the customer has acce
 ## Scope
 ### Iteration 1
 * Meetings with the client (Everyone, 4h each)
-* Project vision (Stiivo, 2h)
-* Functional Requirements (Stiivo and Martin, 4h)
-* Non-Functional Requirements (Martin, 4h)
+* [Project vision](https://github.com/stacc-dasso/woocommerce-extension/issues/1) (Stiivo, 2h)
+* [Functional requirements](https://github.com/stacc-dasso/woocommerce-extension/issues/2) (Stiivo and Martin, 4h)
+* [Non-functional requirements](https://github.com/stacc-dasso/woocommerce-extension/issues/3) (Martin, 4h)
 * Project plan (Everyone, 11h total)
-  * Work process (Hannes, 5h)
-  * Scope (Lauri, 5h)
+  * [Work process](https://github.com/stacc-dasso/woocommerce-extension/issues/4) (Hannes, 5h)
+  * [Scope](https://github.com/stacc-dasso/woocommerce-extension/issues/5) (Lauri, 5h)
 * Collaboration Infrastructure - VCS (Lauri, 1h)
 * Collaboration Infrastructure - Wiki (Stiivo, 1h)
 * Collaboration Infrastructure - Issue Tracker (Lauri, 1h)

@@ -73,7 +73,7 @@ We all agree that the solution works and is acceptable and the customer has acce
   * API (30h total)
     * Framework for connecting to API (Lauri, 20h)
     * Request API status from API (Stiivo, 10h)
-
+  * Unit tests(Everyone, 5h each)
 ### Iteration 3
 * Front end
   * Admin panel

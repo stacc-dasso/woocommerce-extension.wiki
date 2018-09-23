@@ -37,19 +37,32 @@ We all agree that the solution works and is acceptable and the customer has acce
 
 ## Scope
 ### Iteration 1
+* Meetings with client (Everyone, 4h)
 * Project vision (Stiivo, 2h)
 * Functional Requirements (Stiivo and Martin, 4h)
 * Non-Functional Requirements (Martin, 4h)
-* Project plan (Everyone, 11h)
+* Project plan (Everyone, 11h total)
   * Work process (Hannes, 5h)
   * Scope (Lauri, 5h)
 * Collaboration Infrastructure - VCS (Lauri, 1h)
 * Collaboration Infrastructure - Wiki (Stiivo, 1h)
 * Collaboration Infrastructure - Issue Tracker (Lauri, 1h)
 ### Iteration 2
-* Front end
-  * 
+* Meetings with client (Everyone, 4h)
+* Front end (10h total)
+  * UI mockup (Hannes, 10h)
 * Back end
+  * Wordpress plugin base (Lauri, 15h)
+  * Events (40h total)
+    * Access and process add-to-cart events. (Martin, 8h)
+    * Access product view events. (Martin, 8h)
+    * Access purchase events. (Martin, 8h)
+    * Access search events. (Hannes, 8h)
+    * Access recommendation events. (Stiivo, 8h)
+  * API (30h total)
+    * Framework for connecting to API (Lauri, 20h)
+    * Request API status from API (Stiivo, 10h)
+
 ### Iteration 3
 ### Iteration 4									
 * Setting up tasks  

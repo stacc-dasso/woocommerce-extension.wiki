@@ -24,5 +24,5 @@
 14. The purchase event is caught and sent to STACC.
 
 ### Alternative scenarios
-* If instead of clicking on one of the recommended items, the user instead clicks on an unrelated product in the store, that information is still sent to STACC and a new recommendation box generated in product view.
+* If instead of clicking on one of the recommended items, the user clicks on an unrelated product in the store, that information is still sent to STACC and a new recommendation box generated in product view.
 * If instead of going straight to checkout after selecting an item, the user continues to browse items, events are still sent to STACC and new recommendation boxes generated.

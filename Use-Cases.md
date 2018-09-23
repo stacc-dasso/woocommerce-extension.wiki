@@ -8,7 +8,7 @@
 * Customer of the web store
 
 ### Main scenario
-1. The user enters the main page of the web store.
+1. The user is on the main page of the web store.
 2. The extension asks the STACC recommender system for a list of recommended products to display.
 3. The extension generates a box containing information on the products received from the STACC recommender system.
 4. The user finds a product they would like to purchase from the recommended products and clicks on it in the recommender box.

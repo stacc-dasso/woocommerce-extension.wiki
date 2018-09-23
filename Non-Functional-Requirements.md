@@ -8,3 +8,4 @@
 8. The extension shall not change the look of the web store if no recommendations are available.
 9. The extension shall perform tasks asynchronously.
 10. The recommender box shall be customizable via css.
+11. kui ostukorv liiga suureks, ei tohi kuluda pool tundi, et lahti parseda, mis ostukorvis on.

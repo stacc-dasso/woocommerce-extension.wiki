@@ -30,21 +30,21 @@ We all agree that the solution works and is acceptable and the customer has acce
 
 ## Scope
 ### Iteration 1
-* Project vision
-* Functional Requirements
-* Non-Functional Requirements
-* Project plan
+* Project vision (Stiivo, 2h)
+* Functional Requirements (Everyone, 4h)
+* Non-Functional Requirements (Everyone, 4h)
+* Project plan (Everyone, 15h)
 * Collaboration Infrastructure - VCS (Lauri, 1h)
 * Collaboration Infrastructure - Wiki (Stiivo, 1h)
-* Collaboration Infrastructure - Issue Tracker
+* Collaboration Infrastructure - Issue Tracker (Hannes, 1h)
 ### Iteration 2
 * Front end
-  * a
+  * 
 * Back end
 ### Iteration 3
 ### Iteration 4									
 * Setting up tasks  
-* Testing tasks  
+* Testing tasks  er
 * Access and log mouseclick events.
 * Access add-to-cart events.
 * Access product view events.

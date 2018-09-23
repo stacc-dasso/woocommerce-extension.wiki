@@ -12,7 +12,7 @@
 * Recommender boxes shall be viewable in different screen sizes ranging from a 4 inch smartphone with a screen resolution of 384x640 to a 50 inch screen with a resolution of 3840x2160.
 
 ### Fault tolerance
-* The extension shall not change the look of the web store if no recommendations are available.
+* The extension shall not change the look of the web store if it is unable to fetch recommendations for the user.
 * The extension shall perform tasks asynchronously to minimize its impact on loading times.
 * The extension shall not affect the rest of the web store upon encountering a problem. 
 

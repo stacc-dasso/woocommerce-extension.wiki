@@ -9,7 +9,7 @@
 
 ### Main scenario
 1. The user is on the main page of the web store.
-2. The extension asks the STACC recommender system for a list of recommended products to display.
+2. The extension asks the STACC recommender system for a list of recommended products to display, based on the user's identificator.
 3. The extension generates a box containing information on the products received from the STACC recommender system.
 4. The user finds a product they would like to purchase from the recommended products and clicks on it in the recommender box.
 5. This event is caught by the extension and STACC's recommender system is informed that the user has clicked on a product and new recommendations should be generated.

@@ -89,4 +89,5 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Comprehensive testing
   * Unit tests
   * Selenium tests
-### Iteration 4									
+### Iteration 4
+* Internal accceptance testing							

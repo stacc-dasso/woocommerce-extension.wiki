@@ -3,13 +3,13 @@
   * Back end 
 * Hannes Saariste
   * Front end
-  * Back end support
+  * Help with back end
 * Stiivo Siider Responsibility: Testing. Support for back end  
   * Testing
-  * Back end support
+  * Help with back end
 * Martin Jürgel 
   * Documentation
-  * Support for back end and testing
+  * Help with back end, testing
 
 ## Communication means
 * At least a biweekly meeting with the customer, more often if necessary. 

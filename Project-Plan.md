@@ -37,7 +37,7 @@ We all agree that the solution works and is acceptable and the customer has acce
 
 ## Scope
 ### Iteration 1
-* Meetings with client (Everyone, 4h)
+* Meetings with client (Everyone, 4h each)
 * Project vision (Stiivo, 2h)
 * Functional Requirements (Stiivo and Martin, 4h)
 * Non-Functional Requirements (Martin, 4h)
@@ -48,7 +48,7 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Collaboration Infrastructure - Wiki (Stiivo, 1h)
 * Collaboration Infrastructure - Issue Tracker (Lauri, 1h)
 ### Iteration 2
-* Meetings with client (Everyone, 4h)
+* Meetings with client (Everyone, 4h each)
 * Front end (10h total)
   * UI mockup (Hannes, 10h)
 * Back end (85h total)

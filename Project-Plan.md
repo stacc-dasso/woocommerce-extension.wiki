@@ -35,7 +35,7 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Non-Functional Requirements (Martin, 4h)
 * Project plan (Everyone, 15h)
   * Work process (Hannes, 5h)
-  * Scope (Lauri, 3h)
+  * Scope (Lauri, 5h)
 * Collaboration Infrastructure - VCS (Lauri, 1h)
 * Collaboration Infrastructure - Wiki (Stiivo, 1h)
 * Collaboration Infrastructure - Issue Tracker (Lauri, 1h)

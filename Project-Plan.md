@@ -39,7 +39,7 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Collaboration Infrastructure - Issue Tracker
 ### Iteration 2
 * Front end
-  * 
+  *
 * Back end
 ### Iteration 3
 ### Iteration 4									

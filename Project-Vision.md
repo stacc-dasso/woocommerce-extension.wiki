@@ -9,4 +9,4 @@ Currently, STACC can only provide this solution to clients using Magento web-sto
 * Customers of the web stores, to find products they might not have found otherwise
 
 # What type of system will it be and what will the system allow its users to achieve? 
-A WooCommerce extension that is able to send user events (clicks (product view), add-to-cart, purchase, search) with item information to STACC’s recommendation system and then retrieve and display recommendations to the user.
+A WooCommerce extension that is able to send user events (clicks, product view, add-to-cart, purchase, search) with item information to STACC’s recommendation system and then retrieve and display recommendations to the user.

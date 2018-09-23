@@ -51,7 +51,7 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Meetings with client (Everyone, 4h)
 * Front end (10h total)
   * UI mockup (Hannes, 10h)
-* Back end
+* Back end (85h total)
   * Wordpress plugin base (Lauri, 15h)
   * Events (40h total)
     * Access and process add-to-cart events. (Martin, 8h)

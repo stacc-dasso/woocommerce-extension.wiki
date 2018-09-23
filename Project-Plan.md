@@ -34,10 +34,13 @@ We all agree that the solution works and is acceptable and the customer has acce
 * Functional Requirements
 * Non-Functional Requirements
 * Project plan
-* Collaboration Infrastructure - VCS
-* Collaboration Infrastructure - Wiki
+* Collaboration Infrastructure - VCS (Lauri, 1h)
+* Collaboration Infrastructure - Wiki (Stiivo, 1h)
 * Collaboration Infrastructure - Issue Tracker
 ### Iteration 2
+* Front end
+  * 
+* Back end
 ### Iteration 3
 ### Iteration 4									
 * Setting up tasks  

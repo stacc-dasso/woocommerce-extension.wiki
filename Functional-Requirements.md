@@ -1,5 +1,5 @@
 ### Extension
-1. The extension shall notify the user upon successful installation.  
+1. The extension shall show a message to the user upon successful installation.  
 1. As a web store admin, I shall be able to establish a link to STACC’s recommender system from an admin panel by specifying an API key and shop ID.
 1. The extension shall access user events (mouse clicks, add-to-cart, purchase, product view, search).
 1. The extension shall display recommended products in web stores using WordPress widget system.

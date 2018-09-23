@@ -1,8 +1,8 @@
 ## Roles in project
-Hannes - Team leader. Responsibility: Front end  
-Lauri - Responsibility: Back end  
-Stiivo - Responsibility: Testing. Support for back end  
-Martin - Responsibility: Documentation. Support for back end and testing
+* Lauri - Team lead Responsibility: Back end 
+* Hannes - Responsibility: Front end  
+* Stiivo - Responsibility: Testing. Support for back end  
+* Martin - Responsibility: Documentation. Support for back end and testing
 
 ## Communication means
 * At least a biweekly meeting with the customer, more often if necessary. 

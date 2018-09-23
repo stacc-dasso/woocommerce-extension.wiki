@@ -1,7 +1,9 @@
 1. The extension shall not affect the rest of the web store upon encountering a problem. 
 2. Recommender boxes shall work on Firefox version 40.0 and above, Google Chrome version 40.0 and above.
 3. The syncing of the inventory will be done in batches of 250 products.
-3. For web stores containing less than 500 product types, syncing shall be done in less than 10 seconds. (lihtsalt mingi estimate)
-4. The extension shall be able to support ??? amount of users concurrently without affecting the response time in a perceivable way.
-5. The recommender box shall be viewable in different screen sizes/resolutions and adapt accordingly.
-6. A web store administrator shall be able to establish a link to the STACC recommender system in less than 1 hour.
+4. For web stores containing less than 500 product types, syncing shall be done in less than 10 seconds. (lihtsalt mingi estimate)
+5. The extension shall be able to support ??? amount of users concurrently without affecting the response time in a perceivable way.
+6. The recommender box shall be viewable in different screen sizes/resolutions and adapt accordingly.
+7. A web store administrator shall be able to establish a link to the STACC recommender system in less than 1 hour.
+8. The extension shall not create an empty box if no recommendations are available.
+9. The extension shall perform tasks asynchronously.

@@ -28,18 +28,18 @@ Through feedback from the customer, from either online or in-person meetings. If
 ### How you are internally going to build the accepted solution (who assigns the tasks, who is going to implement it, will the tests be written, will code be reviewed, who is going to verify, who is doing the validation, etc)
 Tasks will be assigned by the team leader. Back end tasks will be mainly for Lauri, Stiivo and Martin. Hannes will look after the front end tasks, with Stiivo and Martin helping as needed. Progress will be documented and all challenges encountered along the way written down in the wiki as per the client's request.
 
-Initial development of a feature will be done in a new local branch. Unit tests for all new features will be written by the developer in charge of writing the feature. Once the developer wishes to merge their code into the dev branch, they will do a pull request. After this, the code will be reviewed by a team member and if approved, the code will be merged with the dev branch. At this point, the feature is considered "done" and ready to be demonstrated to the customer.
+Initial development of a feature will be done in a new local branch (feature branch). Unit tests for all new features will be written by the developer in charge of writing the feature. Once the developer wishes to merge their code into the dev branch, they will do a pull request. After this, the code will be reviewed by a team member and if approved, the code will be merged with the dev branch. At this point, the feature is considered "done" and ready to be demonstrated to the customer.
 
 The dev branch will be merged with the master branch every time a milestone is reached - in our case, at the end of every iteration. Before merging, all team members must have looked at the code and given their approval.
 
 ### When do you consider something ready to be published to the customer for review
-As the customer will have access to our repository, they can review our work at any time. But when we are showcasing the features we have developed to the customer, we expect the feature to have at least one test on it and have another member of the team review the code.
+As the customer will have access to our repository, they can review our work at any time. Other than that, everything that'll get merged to the dev branch will be ready for customer review.
 
 ### How do you gather feedback from the customer and/or end users.
 For the customer, we communicate online through Slack and Discord and have biweekly meetings where we show our work and ask for feedback. 
 
 ### What is the definition of DONE on a task 
-We all agree that the solution works and is acceptable and the customer has accepted it. 
+A task is done when it reaches the development branch and the customer has reviewed it. 
 
 ## Scope
 ### Iteration 1

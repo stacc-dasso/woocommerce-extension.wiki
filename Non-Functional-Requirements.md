@@ -1,8 +1,5 @@
-1. The extension shall not affect the rest of the web store upon encountering a problem. 
 2. Recommender boxes shall work on Firefox version 40.0 and above, Google Chrome version 40.0 and above.
 3. The syncing of the inventory will be done in batches of 250 products.
-8. The extension shall not change the look of the web store if no recommendations are available.
-9. The extension shall perform tasks asynchronously.
 10. The recommender box shall be customizable via css.
 
 ### Scalability
@@ -15,3 +12,8 @@
 
 ### Adaptability
 1. The recommender box shall be viewable in different screen sizes/resolutions and adapt accordingly.
+
+### Fault tolerance
+1. The extension shall not change the look of the web store if no recommendations are available.
+2. The extension shall perform tasks asynchronously.
+3. The extension shall not affect the rest of the web store upon encountering a problem. 

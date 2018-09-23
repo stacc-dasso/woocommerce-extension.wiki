@@ -13,46 +13,46 @@ Admin frontend(admin paneel - API key, Shop ID autentimiseks.
 Kliendi frontend
 
 Koodimisstandardid
-	* kogu backend PHP
-	* WordPressi standardid
+* kogu backend PHP
+* WordPressi standardid
 	
 Ostu mõjutamine soovitustega
-	* korvi lisamine -> ostmine (mõistliku ajavahemiku sees).
-	* Olulised on lõpp-kasutaja eelnevad ja sessioonijooksul tehtud sammud.
+* korvi lisamine -> ostmine (mõistliku ajavahemiku sees).
+* Olulised on lõpp-kasutaja eelnevad ja sessioonijooksul tehtud sammud.
 
 Magentost kasutatavad Helperid Stacci apiga suhtlemiseks ja mudeli observerid poega seotud eventidega
-	* Neid saab Woocommerce extensioni tegemisel
+* Neid saab Woocommerce extensioni tegemisel
 
 Integratsioon WooCommercei ja STACCi API vahel
-	* evendid on olulised
+* evendid on olulised
 
 Sündmused mida vaja kätte saada
-	* view 
-	* add to cart
-	* purchase
-	* toote id
-	* sessiooni id
-	- vaja et vastaks endpoindi nõuetele
+* view 
+* add to cart
+* purchase
+* toote id
+* sessiooni id
+- vaja et vastaks endpoindi nõuetele
 
 - Keeruliseks osutub arvatavasti toodete info kättesaamine.
 - Võimalusel vältida terve kataloogi sünkimist (nt peidetud toodete mittesünkimine), muidu teha osade kaupa.
 - Try-catchide tegemine, kui midagi valesti läheb, et poe enda tegevust ei häiriks.
 
 Testimine
-	* unit testid
-	* integratsiooni testid (API ja WooCommerce koostöö)
-	* stress testid (sünkimine, arvestada läbikukkumisega pärast installimist)
-	- kliendipoolset testimist pole
+* unit testid
+* integratsiooni testid (API ja WooCommerce koostöö)
+* stress testid (sünkimine, arvestada läbikukkumisega pärast installimist)
+- kliendipoolset testimist pole
 
 Lihtne API tööprotsessi jada
-	1. eventide kättesaamine
-	2. API poole saatmine
-	3. APIlt saadud info kättesaamine ja displaymine
+1. eventide kättesaamine
+2. API poole saatmine
+3. APIlt saadud info kättesaamine ja displaymine
 
 Branchid
-	* Master branch
-	* Development branch
-	* Feature branch (<- siin toimub esialgne loomine)
+* Master branch
+* Development branch
+* Feature branch (<- siin toimub esialgne loomine)
 
 - Võimalik kuvada soovitusi ükskõik kus (div template, mille saab ükskõik kuhu lisada, Wordpressi widget).
 - suutma suhelda APIga (algselt Mockup APIga).

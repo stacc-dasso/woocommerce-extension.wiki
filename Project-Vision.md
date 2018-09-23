@@ -4,7 +4,7 @@ It is important for web stores to recommend relevant products to their users to 
 # Who is going to use the system? 
 * STACC, for training its recommendation model and making it more marketable
 * Web stores using WordPress + WooCommerce, for increasing sales
-* Customers of the web stores, to find products they might've not found otherwise
+* Customers of the web stores, to find products they might not have found otherwise
 
 # What type of system will it be and what will the system allow its users to achieve? 
 A WooCommerce extension that is able to send user events (clicks (product view), add-to-cart, purchase, search) with item information to STACC’s recommendation system and then retrieve and display recommendations to the user.

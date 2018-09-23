@@ -22,7 +22,7 @@
 * The recommender box shall be customizable via css.
 
 ### Development standards
-* The project shall meet PHP 7.1 Wordpress 4.9.8 coding standards.
+* The project shall meet PHP 7.1 and Wordpress 4.9.8 coding standards.
 
 ### Development technologies
 * PHP

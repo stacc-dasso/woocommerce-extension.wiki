@@ -1,10 +1,8 @@
 # **First Meeting**
-
 ## Kohalolijad
 Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masin, Raul Muser
 
-
-## Notes from the first meeting with STACC
+## Notes
 
 - Vaja sündmused mida klient teeb, seejärel soovitab tooteid.
 - Eesmärk laiendada firma turuosa, leida uusi kliente kes kasutavad wordpress+woocommerce.
@@ -67,3 +65,11 @@ Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masin, 
 * Peab olema piisavalt testitud, et saaks kasutada suvalise Wordpress+woocomeerce leheküljel.
 * Sünkimiseks mõistlik aeg (sõltuvalt serverist ja andmetest).
 * Installimine peab olema võimalikult lihtne (mittefunktsionaalne).
+
+
+
+# **Second meeting**
+## Kohalolijad
+Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masin
+
+## Notes

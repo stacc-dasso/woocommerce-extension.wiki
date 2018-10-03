@@ -1,4 +1,4 @@
-# **First Meeting**
+# **First meeting**
 ## Kohalolijad
 Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masin, Raul Muser
 

@@ -11,4 +11,4 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 
 # Iteration 2
 * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-Minutes)
-[Second meeting](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-Minutes#second-meeting)
+[(Second meeting)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-Minutes#second-meeting)

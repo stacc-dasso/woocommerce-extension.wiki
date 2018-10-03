@@ -1,2 +1,2 @@
-* [First meeting (10.09.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/First-Meeting-Minutes#first-meeting)
-* [Second meeting (21.09.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Second-meeting-minutes#second-meeting)
+* [First meeting (10.09.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/First-meeting-minutes#first-meeting-10092018)
+* [Second meeting (21.09.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Second-meeting-minutes#second-meeting-21092018)

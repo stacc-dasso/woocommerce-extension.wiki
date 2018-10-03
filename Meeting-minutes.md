@@ -1,0 +1,2 @@
+* [First meeting](https://github.com/stacc-dasso/woocommerce-extension/wiki/First-Meeting-Minutes#first-meeting)
+* [Second meeting](https://github.com/stacc-dasso/woocommerce-extension/wiki/Second-meeting-minutes#second-meeting)

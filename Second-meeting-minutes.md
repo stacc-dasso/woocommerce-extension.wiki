@@ -1,4 +1,4 @@
-# **Second meeting**
+# **Second meeting** (21.09.2018)
 ## Kohalolijad
 Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masin
 

@@ -73,7 +73,7 @@ Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masin, 
 Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masin
 
 ## Notes (RAW; TODO)
-selenium nice to have, olulised ka unit testid, "done" kohta ei ole rangeid nõudeid, sobib ka "good effort" või see, et lahendusele lähedale liigub, klient ise ei ole kindel, kas tahab sellele üldse pühenduda või outsourceda.
+selenium nice to have, olulised ka unit testid, "done" kohta ei ole rangeid nõudeid, sobib ka "good effort" või see, et lahendusele lähedale liigub
 saame VMi, sinna CI, woocommerce laienduse jooksma ning seal ka demod lisaks (kuidas customer teab mis toimub)
 dokumentatsiooni tegemisel järgida wordpressi standardeid, magentol koodistandardi php testid ja laiendus, kas kood vastab magento standardile - wordpressile analoog?
 unit testid tehku igaüks ise oma koodile. masterisse mergemisel mitme pea kontroll. valideerimine demodel.

@@ -9,16 +9,17 @@
 
 ### Main scenario
 1. The user is on the main page of the web store.
-2. The extension asks the STACC recommender system for a list of recommended products to display, based on the user's identificator.
+2. The extension asks the STACC recommender system for a list of recommended products to display, based on the user's identificator and the identificator of the pages recommendation box.
 3. The extension generates a box containing information on the products received from the STACC recommender system.
 4. The user finds a product they would like to purchase from the recommended products and clicks on it in the recommender box.
-5. This event is caught by the extension and STACC's recommender system is informed that the user has clicked on a product and new recommendations should be generated.
+5. This event is caught by the extension and all the necessary information about it is sent to the STACC's recommender system.
 6. The user is directed to the product's page in the web store (product view).
-7. The extension receives a list of recommended products to display from the STACC recommender system.
+7. The extension asks the STACC recommender system for a list of recommended products to display, based on the user's identificator and the identificator of the pages recommendation box.
 8. The extension generates a box containing information on the products received from the STACC recommender system.
 9. The user proceeds to add the product to their shopping cart.
-10. The extension catches the add-to-cart event and informs the STACC recommender system.
+10. The extension catches the add-to-cart event and sends infromation to the STACC recommender system.
 11. The user proceeds to checkout.
+12. The extension asks the STACC recommender system for a list of recommended products to display, based on the user's identificator and the identificator of the pages recommendation box.
 12. A recommendation box with recommendations based on the user's shopping cart is displayed on the checkout page.
 13. The user pays for the item.
 14. The purchase event is caught and sent to STACC.
@@ -26,6 +27,8 @@
 ### Alternative scenarios
 * If instead of clicking on one of the recommended items, the user clicks on an unrelated product in the store, that information is still sent to STACC and a new recommendation box generated in product view.
 * If instead of going straight to checkout after selecting an item, the user continues to browse items, events are still sent to STACC and new recommendation boxes generated.
+* If STACC's recommender system has never seen the user's identificator it will send general recommendations, instead of personalized ones.
+* If sending events or recieveing and displaying recommendations runs into an error, it will be logged locally.
 
 [Related issues](https://github.com/stacc-dasso/woocommerce-extension/issues?utf8=%E2%9C%93&q=label%3AUC1+)
 

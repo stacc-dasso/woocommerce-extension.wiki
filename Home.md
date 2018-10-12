@@ -10,4 +10,13 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * [First Meeting Minutes (In Estonian)](https://github.com/stacc-dasso/woocommerce-extension/wiki/First-meeting-minutes#first-meeting-10092018)
 
 # Iteration 2
-* [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
+* Application functionality
+* Continuous Integration
+* [Detailed Requirements](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases)
+* UI wireframes/mockups
+* Scope
+* Release notes
+* Collaboration infrastructure:
+  * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
+  * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
+  * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)

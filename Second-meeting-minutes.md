@@ -2,68 +2,97 @@
 ## Kohalolijad
 Martin Jürgel, Stiivo Siider, Lauri Leiten, Hannes Saariste, Karl-Oskar Masing
 
-## Notes (RAW; TODO)
-selenium nice to have, olulised ka unit testid, "done" kohta ei ole rangeid nõudeid, sobib ka "good effort" või see, et lahendusele lähedale liigub
-saame VMi, sinna CI, woocommerce laienduse jooksma ning seal ka demod lisaks (kuidas customer teab mis toimub)
-dokumentatsiooni tegemisel järgida wordpressi standardeid, magentol koodistandardi php testid ja laiendus, kas kood vastab magento standardile - wordpressile analoog?
-unit testid tehku igaüks ise oma koodile. masterisse mergemisel mitme pea kontroll. valideerimine demodel.
+## Notes
+### Testimine
+* Selenium - "nice to have"
+* Olulised on unit testid
+* unit testid kirjutab igaüks ise oma koodile
 
-nädalas korra anda review kliendile, mis nädalal tehtud on, feedback.
+### Töö kulg
+* "done" kohta ei ole rangeid nõudeid  
+* sobib "good effort" või see, et lahendusele lähedale liigub
+* masterisse mergimisel mitme pea kontroll
+* valideerimine demodel
 
-task on "done" siis, kui ta jõuab developmenti. oluline teada saada, mis keerulised kohad, mida nõmedad lahendada selle projekti raames, panna wikissse kirja
+### Kuidas klient teab, mis toimub
+* VM, WordPress+WooCommerce jooksma ning seal ka demod lisaks
+* nädalas korra anda review kliendile, mis tehtud on, feedback
 
-on süsteem, on api, on tarvis soovitused saada kliendile nähtavaks, on vaja saada kliendi (e-poe) poolest teatud andmeid. woocommerce laiendus võimaldab saada oma soovitud mootorite, mudelite treenimiseks sündmuseid, mida kasutajad teevad, vaatavad, huvituvad
-samuti on vaja saada e-poelt nende tooteid. 
+### Dokumentatsioon
+* dokumentatsiooni tegemisel järgida wordpressi standardeid
+* magentol koodistandardi php testid ja laiendus, kas kood vastab magento standardile - wordpressile analoog?
 
-kes? veebipood, veebipoe ostleja ning stacc
+### Veel töö kulgu
+* task on "done" siis, kui ta jõuab developmenti
+* oluline teada saada, mis keerulised kohad. panna wikissse kirja
 
-väärtused: veebipoest ostleja saab soovitusi ehk võib leida asju, mida tal vaja on arvestades varasemast käitumist ning seda,
-mis tooteid vaadanud on. veebipoe poolest upsell - müü androidi asemel iphone, cross-sell - ostad selle toote, aga
-koos selle tootega ostetakse tihti ka see toode - stacc vaatab ostumustreid ja soovitab seotud asju. 
-kliendid jõuavad toodeteni, kuhu muidu ei oleks vb jõudnud. stacc - backend kasutab süsteemi, treenib selle abil oma mudelit,
-saab sisendiks tooteid, evnte ja analüüsib kliendi käitumist, lõppeesmärk analüüsida ja ennustada kliendi käitumist, 
-genereerida parimaid soovitusi. samas on süsteemi vaja ka selleks, et ilma süsteemita ei saa soovitusi viia klientideni, 
-kes kasutavad woocommerce ja wordpressi. seega vaja selleks, et teha turustatavaks.
+### Süsteemi üldidee
+* veebi frontend ja api vaheliides
+* süsteem ja api
+* tarvis soovitused saada kliendile nähtavaks
+* vaja saada kliendi (e-poe) poolest teatud andmeid
+* woocommerce laiendus võimaldab saada oma soovitud mudelite treenimiseks sündmuseid, mida kasutajad teevad, vaatavad, huvituvad
+* samuti on vaja saada e-poelt nende tooteid. 
 
-tegu on veebi frontendiga, api vaheliidesega
+### Süsteemi kasutajad
+* veebipood
+* veebipoe ostlejad 
+* STACC
 
-1) süsteem peab suutma kuvada apist tulnud soovitusi
-2) süsteem peab saatma meie APIle veebipoe ostlejate sündmusi - valik magento baasil, vaadata, mida saab woocommercest kätte
-user evendiga kaasas meta andmed - 
-tooteag kaasa item id, stacc id (kasutaja id), veebisait, properties (catalog, color)
-mida logima - infot ja debugi pole vaja, samas konfitav sellemaani, et testkeskkonnas veebipoes kui problemaatilisem case, klient saab panna debug mode peale ja kogu jama saadetakse staccile (errorid, criticalid)
-infot pole vaja logida, logisse panna syncimise algus ja lõpp. logide üleviimine öösiti, peale syncimist.
+### Kasutajate väärtused
+* Veebipoest ostleja:
+  * saab soovitusi toodete kohta
+  * võib leida asju, mida tal vaja on arvestades varasemast käitumist ning seda, mis tooteid vaadanud on. 
+* Veebipood: 
+  * upsell - müü androidi asemel iphone
+  * cross-sell - ostad selle toote, aga koos selle tootega ostetakse tihti ka see toode (stacc vaatab ostumustreid ja soovitab seotud asju) 
+  * nende kliendid jõuavad toodeteni, kuhu muidu ei oleks jõudnud (rohkem tooteid müüa)
+* STACC:
+  * backend kasutab süsteemi, treenib selle abil oma mudelit,
+  * saab sisendiks tooteid, evente ja analüüsib kliendi käitumist
+  * lõppeesmärk analüüsida ja ennustada kliendi käitumist, genereerida parimaid soovitusi.
+  * samas on süsteemi vaja ka selleks, et ilma süsteemita ei saa soovitusi viia klientideni, kes kasutavad woocommerce ja wordpressi. 
+  * seega vaja selleks, et teha turustatavaks.
 
-get info - integratsioonitest, kas saab ligi poele
-3) peab suutma saata tooteid, tahavad panna mingi arvutamise et leida kui toode otsa saab
-toodete arvu inventorys tahab syncida vist, peab üle vaatama, hea teha batchidena mitte korraga, atm teeb 250 toote kaupa
+### Süsteemi funktsionaalsus
+* süsteem peab suutma kuvada apist tulnud soovitusi
+* süsteem peab saatma meie APIle veebipoe ostlejate sündmusi
+  * valik magento baasil, vaadata, mida saab woocommercest kätte
+* user evendiga kaasas meta andmed - 
+  * tootega kaasa item id, stacc id (kasutaja id), veebisait, properties (catalog, color)
+* logimine: 
+  * infot ja debugi pole vaja
+  * logimine konfigureeritav sellemaani, et testkeskkonnas veebipoes problemaatilisema olukorra puhul saab klient aktiveerida "debug mode"
+  * logid saadetakse staccile (errorid, criticalid)
+  * logisse panna syncimise algus ja lõpp
+  * logide üleviimine öösiti, peale syncimist.
+* get info - integratsioonitest, kas saab ligi poele
+* peab suutma saata tooteid, tahavad panna mingi arvutamise et leida kui toode otsa saab
+* toodete laoseisu (kogustega) syncimine, peab üle vaatama, hea teha batchidena mitte korraga, atm teeb 250 toote kaupa
+* suudab kuvada peale eventide kättesaamist recommendationid.
+  * mudelit treenitakse iga öö kasutajatelt saadud eventide põhjal
+  * parameetrina võetakse ainult auth, muu kõik kehas
+  * vaja teada, mis toode, kellele soovitada
+  * block_id = ühel veebipoel saab olla mitu kohta kus soovitusi kuvada, seda soovituse asja võiks lihtsalt saada võtta ja paigutada igalepoole
+* peab saatma kiirelt logisid kui läheb süsteemil on väga suured rikked
 
-4) suudab kuvada peale eventide kättesaamist recommendationid. mudelit treenitakse iga öö kasutajatelt saadud eventide põhjal
-parameetrina võetakse ainult auth, muu kõik kehas. vaja teada, mis toode, kellele soovitada, block_id = ühel veebipoel saab olla mitu kohta kus soovitusi kuvada, seda soovituse asja võiks lihtsalt saada võtta ja toppida igalepoole
+### NFR
+* kood woocommerce ja wordpressi standarditega kooskõlas
+* kui extension katki, ei tõmba maha veebipoodi
+* suhtlus APIga asünkroonne, vb laadida alles siis kui leht laetud
+* extension ei tohiks klientidele tekitada ajakulu
+* kui soovitusi pole kuvada, siis mitte mingit katkist asja kuvada
+* turvalisus - jsoni asjad bodys krüpteeritakse ära, api key + salasõna - mitte postitada public repodesse
+* customization css baasil
+* install nii lihtne kui võimalik, ideaalis saaks kasutada ilma arendajapoolse sekkumiseta - seni pole selleni jõutud
+* süsteem peab olema logitud - kui midagi kriitilist hakkab juhtuma, peab teada olema, samuti peab teada olema, kuidas süsteemi kasutatakse - seda saab eventide kaudu
+* dokumentatsioon, tööprotsessi kirjeldus, kuidas probleemid on lahendatud
+* kui soovitusi ei saa kätte, ei kuva mitte midagi, kui mingi muu error, siis ei oodata minut aega enne kui klient edasi lastakse, vaid tehakse asju asünkroonselt
+* skaleeruvus - kui ostukorv liiga suureks, ei tohi kuluda pool tundi, et lahti parseda, mis ostukorvis on. 
+* IE väiksem 9 = ei pea töötama
 
-5) peab saatma logisid kui läheb väga pekki
-
-klient saab mingid credentialid, millega django serverist saavad API key ja asjad
-
-NFR
-
-1) kood woocommerce wordpressi standarditega kooskõlas
-2) kui extension katki, ei tõmba maha veebipoodi, suhtlus APIga asünkroonne, vb laadida alles siis kui leht laetud
-3) extension ei tohiks klientidele tekitada ajakulu
-4) kui soovitusi pole kuvada, siis mitte mingit katkist asja kuvada
-
-jsoni asjad bodys krüpteeritakse ära, api key + salasõna - mitte postitada public repodesse, kuid rohkem nõudeid turvalisuse poolest pole
-
-5) customization css baasil
-6) install nii lihtne kui võimalik, ideaalis saaks kasutada ilma arendajapoolse sekkumiseta - seni pole selleni jõutud
-7) süsteem peab olema logitud - kui midagi kriitilist hakkab juhtuma, peab teada olema, samuti peab teada olema, kuidas süsteemi kasutatakse - seda saab eventide kaudu
-8) dokumentatsioon, tööprotsessi kirjeldus, kuidas probleemid on lahendatud
-9) kui soovitusi ei saa kätte, ei kuva mitte midagi, kui mingi muu error, siis ei oodata minut aega enne kui klient edasi lastakse, vaid tehakse asju asünkroonselt
-10) skaleeruvus - kui ostukorv liiga suureks, ei tohi kuluda pool tundi, et lahti parseda, mis ostukorvis on. 
-11) IE väiksem 9 = ei pea töötama
-
-esimene iteratsioon - keskkondade seadistamine, requirementid
-teine iteratsioon - arenduskeskkonna püstipanek, CI, lokaalselt mockupid, docker, lokaalselt woocommerce wordpressi baaslahendus
-VM marlonilt testkeskkond, seal ka API, woocommerce üleval ja CI. CI jaoks vaja teste
+### Tulevased iteratsioonid
+* esimene iteratsioon - keskkondade seadistamine, requirementid
+* teine iteratsioon - arenduskeskkonna püstipanek, CI, lokaalselt mockupid, lokaalselt woocommerce wordpressi baaslahendus
 
 

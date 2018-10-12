@@ -13,6 +13,6 @@
 
 ### Syncing and Logging
 1. The extension shall sync the available products (quantity as meta-info) through STACC’s API at midnight every day.
-1. The extension shall log errors, warnings and syncing information.
+1. The extension shall log errors, warnings and syncing information. [UC1](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases#use-case-1---buying-a-product)
 1. The extension shall push logs through STACC's API at midnight every day, so STACC can have an overview of possible problems.
 

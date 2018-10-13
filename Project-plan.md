@@ -83,24 +83,24 @@ A task is done when it reaches the development branch and the customer has revie
 ### Iteration 3
 * Meetings with the client (Everyone, 2h each)
 * Front end (15h total)
-  * Recommendation widget (Hannes, 15h)
+  * [Recommendation widget](https://github.com/stacc-dasso/woocommerce-extension/issues/30) (Hannes, 15h)
 * Back end (135h total)
   * Recommendation widget (50h total)
-    * Widget placement (Martin, 15h)
-    * Widget settings (Martin, 15h)
-    * Fetching recommendations from the API connection framework (Hannes, 15h)
-  * Logging (errors, warnings and syncing information) (Hannes, 15h)
+    * [Widget placement](https://github.com/stacc-dasso/woocommerce-extension/issues/31) (Martin, 15h)
+    * [Widget settings](https://github.com/stacc-dasso/woocommerce-extension/issues/32) (Martin, 15h)
+    * [Fetching recommendations from the API connection framework](https://github.com/stacc-dasso/woocommerce-extension/issues/33) (Hannes, 15h)
+  * [Logging errors, warnings and syncing informations](https://github.com/stacc-dasso/woocommerce-extension/issues/34) (Hannes, 15h)
   * API (70h total)
-    * Sending events to the API (Lauri, 20h)
-    * Syncing store's inventory (Stiivo, 15h)
-    * Sending logs through the API (Stiivo, 15h)
-    * Fetching recommended products for a user (Lauri, 20h)
-* Comprehensive testing
+    * [Sending events to the API](https://github.com/stacc-dasso/woocommerce-extension/issues/35) (Lauri, 20h)
+    * [Syncing store's inventory](https://github.com/stacc-dasso/woocommerce-extension/issues/36) (Stiivo, 15h)
+    * [Sending logs through the API](https://github.com/stacc-dasso/woocommerce-extension/issues/37) (Stiivo, 15h)
+    * [Fetching recommended products for a user](https://github.com/stacc-dasso/woocommerce-extension/issues/38) (Lauri, 20h)
+* Comprehensive testing - ?
   * Unit tests
   * Selenium tests
 * Documentation (15h total)
-  * Checking that everything is documented per standards (Martin, 15h)
-* Release notes for Iteration 3 (Hannes, 1h)
+  * [Checking that everything is documented per standards](https://github.com/stacc-dasso/woocommerce-extension/issues/39) (Martin, 15h)
+* [Release notes for Iteration 3](https://github.com/stacc-dasso/woocommerce-extension/issues/40) (Hannes, 1h)
 ### Iteration 4
 * Meetings with the client (Everyone, 2h each)
 * Internal accceptance testing (Everyone, 15h each)

@@ -1,7 +1,7 @@
 # [Recommender Box (Multiple product view)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases#use-case-1---buying-a-product)
 ![UI Mockup](https://i.imgur.com/3Qsb9Rq.png)
 
-# [Recommender Box (Single product view)(https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases#use-case-1---buying-a-product)
+# [Recommender Box (Single product view)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases#use-case-1---buying-a-product)
 ![UI Mockup](https://i.imgur.com/XwioIzk.png)
 
 # [Extensions Settings in Admin Panel](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases#use-case-2---linking-a-web-store-to-the-stacc-recommender-system)

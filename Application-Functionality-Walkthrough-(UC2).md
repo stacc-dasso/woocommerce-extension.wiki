@@ -12,5 +12,5 @@ This is the result of a successful installation:
 ![API has been contacted and the product sync started](https://i.gyazo.com/4c9fe54ed1959921bada9d1169ab2026.png)
 
 ## Covered Alternative Scenarios
-Invalid input (Shop ID = "<html>"; API Key = "")
+Invalid input (Shop ID = "++-a"; API Key = "")
 ![Response to invalid input](https://i.gyazo.com/f8aceac105de51f88541af7f775893b5.png) 

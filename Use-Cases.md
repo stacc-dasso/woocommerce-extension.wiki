@@ -52,7 +52,7 @@
 
 ### Alternative scenarios
 * If invalid credentials are provided, both fields are cleared and the user is informed.
-* If unable to reach STACC's API after successfully verifying shop ID and API key, the user is informed and a new attempt is made every 30 seconds.
+* If unable to reach STACC's API after successfully validating shop ID and API key, the user is informed and a new attempt is made every 30 seconds.
 * Once the API supports it, after clicking "Confirm" the API key and shop ID is sent to STACC and verified.
 
 [Related issues](https://github.com/stacc-dasso/woocommerce-extension/issues?utf8=%E2%9C%93&q=label%3AUC2+)

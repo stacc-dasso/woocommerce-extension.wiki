@@ -46,14 +46,13 @@
 1. User enters valid API key into the API key field in the admin panel.
 2. User enters valid shop ID into the shop ID field in the admin panel.
 3. User clicks on "Confirm".
-4. The data is sent to STACC.
-5. STACC verifies the user's credentials and displays a success message for the user.
-6. The extension attempts to communicate with STACC's API.
-7. Upon success, the user is notified that the install was a success.
-8. The web store's products are synced to STACC's server.
+4. The extension attempts to communicate with STACC's API.
+5. Upon success, the user is notified that the install was a success.
+6. The web store's products are synced to STACC's server.
 
 ### Alternative scenarios
 * If invalid credentials are provided, both fields are cleared and the user is informed.
 * If unable to reach STACC's API after successfully verifying shop ID and API key, the user is informed and a new attempt is made every 30 seconds.
+* Once the API supports it, after clicking "Confirm" the API key and shop ID is sent to STACC and verified.
 
 [Related issues](https://github.com/stacc-dasso/woocommerce-extension/issues?utf8=%E2%9C%93&q=label%3AUC2+)

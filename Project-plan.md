@@ -105,5 +105,5 @@ A task is done when it reaches the development branch and the customer has revie
 * Internal accceptance testing (Everyone, 15h each)
 * Comprehensive testing
   * Unit tests
-  * Selenium tests (Stiivo, 8h)
+  * [Selenium tests](https://github.com/stacc-dasso/woocommerce-extension/issues/47) (Stiivo, 8h)
 * Release notes for Iteration 4 (Hannes, 1h)					

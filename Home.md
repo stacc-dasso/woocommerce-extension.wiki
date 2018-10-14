@@ -14,7 +14,9 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * Continuous Integration
 * [Detailed Requirements](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases)
 * UI wireframes/mockups
-* Scope
+* [Scope](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-plan#iteration-3)
+  * [Iteration 3 tasks](https://github.com/stacc-dasso/woocommerce-extension/milestone/3)
+  * [Iteration 4 tasks](https://github.com/stacc-dasso/woocommerce-extension/milestone/4)
 * Release notes
 * Collaboration infrastructure:
   * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)

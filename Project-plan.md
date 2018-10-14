@@ -94,9 +94,9 @@ A task is done when it reaches the development branch and the customer has revie
     * [Syncing store's inventory](https://github.com/stacc-dasso/woocommerce-extension/issues/36) (Stiivo, 15h)
     * [Sending logs through the API](https://github.com/stacc-dasso/woocommerce-extension/issues/37) (Stiivo, 15h)
     * [Fetching recommended products for a user](https://github.com/stacc-dasso/woocommerce-extension/issues/38) (Lauri, 20h)
-* Comprehensive testing - ?
-  * Unit tests
-  * Selenium tests
+* Comprehensive testing - (10h total)
+  * Unit tests (Everyone, 5h ea)
+  * Selenium tests (Stiivo, 5h)
 * Documentation (15h total)
   * [Checking that everything is documented per standards](https://github.com/stacc-dasso/woocommerce-extension/issues/39) (Martin, 15h)
 * [Release notes for Iteration 3](https://github.com/stacc-dasso/woocommerce-extension/issues/40) (Hannes, 1h)

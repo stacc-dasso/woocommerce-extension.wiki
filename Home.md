@@ -10,7 +10,8 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * [First Meeting Minutes (In Estonian)](https://github.com/stacc-dasso/woocommerce-extension/wiki/First-meeting-minutes#first-meeting-10092018)
 
 # Iteration 2
-* Application functionality
+* Application functionality:
+  * [UC2 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC2))
 * Continuous Integration:
   * [Travis CI](https://travis-ci.com/stacc-dasso/woocommerce-extension/branches)
   * Automatically deployed to the WordPress installation set up on the Uni's VM

@@ -36,7 +36,7 @@
 
 ### Preconditions
 * User is logged into the web store as an admin
-* User has opened the extension's admin panel
+* [User has opened the extension's admin panel](https://github.com/stacc-dasso/woocommerce-extension/wiki/UI-Mockup#extensions-settings-in-admin-panel)
 * User has received an API key and a shop ID from STACC
 
 ### Primary actor

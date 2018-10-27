@@ -28,7 +28,8 @@
 * If instead of clicking on one of the recommended items, the user clicks on an unrelated product in the store, that information is still sent to STACC and a new recommendation box generated in product view.
 * If instead of going straight to checkout after selecting an item, the user continues to browse items, events are still sent to STACC and new recommendation boxes generated.
 * If STACC's recommender system has never seen the user's identificator it will send general recommendations, instead of personalized ones.
-* If sending events or recieveing and displaying recommendations runs into an error, it will be logged locally.
+* If sending events or receiveing and displaying recommendations runs into an error, it will be logged locally.
+* If the API is offline/inaccessible or there is any other error when receiving/displaying recommendations, no recommendation box will be displayed to the user.
 
 [Related issues](https://github.com/stacc-dasso/woocommerce-extension/issues?utf8=%E2%9C%93&q=label%3AUC1+)
 

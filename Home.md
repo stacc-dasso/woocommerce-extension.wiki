@@ -26,5 +26,19 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
   * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
 
-# [Iteration 2](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-2)
+# [Iteration 3](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-2)
+* [Customer Feedback](https://github.com/stacc-dasso/woocommerce-extension/wiki/Customer-Feedback)
+* Application:
+  * [UC1 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC1))
+* Automated tests:
+* Continuous Integration:
+  * [Travis CI](https://travis-ci.com/stacc-dasso/woocommerce-extension/branches)
+  * Automatically deployed to the WordPress installation set up on the Uni's VM
+* [Requirements (anything to change here?)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases)
+* [Scope](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-plan#iteration-4)
+  * [Iteration 4 tasks](https://github.com/stacc-dasso/woocommerce-extension/milestone/4)
 * [Release notes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-3)
+* Collaboration infrastructure:
+  * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
+  * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
+  * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)

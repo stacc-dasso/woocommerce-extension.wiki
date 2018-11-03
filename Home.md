@@ -25,3 +25,6 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
   * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
+
+# [Iteration 2](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-2)
+* [Release notes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-3)

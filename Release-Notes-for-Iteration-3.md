@@ -9,7 +9,6 @@ Version: 0.3.0    Date: 11.11.2018
 6. The extension can fetch products from the API connection framework.
 7. The extension has widget placement settings under Box Preferences
 8. The extension is able to show recommended products at the related products box.
-9. The extension is able to run a set of daily tasks.
 ## Improvements
 **None.**
 ## Fixes

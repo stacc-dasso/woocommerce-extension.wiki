@@ -1,7 +1,7 @@
 # STACC's WooCommerce Extension
 Version: 0.3.0    Date: 11.11.2018
 ## New Features
-1. The extension is using WooCommerce logger.
+1. The extension is using WooCommerce logger and fully able to log.
 2. The extension is able to sync product inventory.
 3. The extension is able to send events to the API.
 4. The extension is able to fetch recommended products for user.
@@ -14,4 +14,5 @@ Version: 0.3.0    Date: 11.11.2018
 ## Fixes
 **None.**
 ## Known Issues
-**None.**
+1. Logging needs to be checked that everything that should be logged, is logged.
+2. 

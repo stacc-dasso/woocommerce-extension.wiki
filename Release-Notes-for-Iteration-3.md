@@ -10,9 +10,11 @@ Version: 0.3.0    Date: 11.11.2018
 7. The extension has widget placement settings under Box Preferences
 8. The extension is able to show recommended products in the related products box.
 ## Improvements
-1. The extension is now able to access applied filters from search events.
+**None.**
 ## Fixes
 **None.**
 ## Known Issues
+**None.**
+## Needs To Be Improved
 1. Logging needs to be checked that everything that should be logged, is logged.
 2. Needs more error handling.

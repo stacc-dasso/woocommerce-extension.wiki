@@ -1,5 +1,5 @@
 # STACC's WooCommerce Extension
-Version: 0.3.0    Date: TBA
+Version: 0.3.0    Date: 11.11.2018
 ## New Features
 1. The extension is using WooCommerce logger.
 2. The extension is able to sync product inventory.
@@ -7,7 +7,8 @@ Version: 0.3.0    Date: TBA
 4. The extension is able to fetch recommended products for user.
 5. The extension can send logs to the API.
 6. The extension can fetch products from the API connection framework.
-7. The extension has widget settings.
+7. The extension has widget placement settings under Box Preferences
+8. The extension is able to show recommended products at the related products box.
 ## Improvements
 **None.**
 ## Fixes

@@ -12,7 +12,7 @@ Version: 0.3.0    Date: 11.11.2018
 ## Improvements
 **None.**
 ## Fixes
-**None.**
+Search filters can be accessed now when working with search events.
 ## Known Issues
 **None.**
 ## Needs To Be Improved

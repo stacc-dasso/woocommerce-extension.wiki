@@ -27,7 +27,6 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
 
 # [Iteration 3](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-2)
-* [Customer Feedback](https://github.com/stacc-dasso/woocommerce-extension/wiki/Customer-Feedback)
 * Application:
   * [UC1 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC1))
 * Automated tests:

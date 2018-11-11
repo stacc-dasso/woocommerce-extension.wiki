@@ -8,7 +8,7 @@ Version: 0.3.0    Date: 11.11.2018
 5. The extension can send logs to the API.
 6. The extension can fetch products from the API connection framework.
 7. The extension has widget placement settings under Box Preferences
-8. The extension is able to show recommended products at the related products box.
+8. The extension is able to show recommended products in the related products box.
 ## Improvements
 **None.**
 ## Fixes

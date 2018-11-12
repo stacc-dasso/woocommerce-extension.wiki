@@ -12,9 +12,9 @@ Version: 0.3.0    Date: 11.11.2018
 ## Improvements
 **None.**
 ## Fixes
-Search filters can be accessed now when working with search events.
+1. Search filters can be accessed now when working with search events.
 ## Known Issues
-**None.**
+1. Multiple Travis builds running automated tests at once will most likely fail, because of limited access to the log-file.
 ## Needs To Be Improved
 1. Logging needs to be checked that everything that should be logged, is logged.
 2. Needs more error handling.

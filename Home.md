@@ -32,6 +32,7 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * Automated tests:
 * Continuous Integration:
   * [Travis CI](https://travis-ci.com/stacc-dasso/woocommerce-extension/branches)
+  * Automated Selenium tests using Steward, tests are executed on the demo server.
   * Automatically deployed to the WordPress installation set up on the Uni's VM
 * [Scope](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-plan#iteration-4)
   * [Iteration 4 tasks](https://github.com/stacc-dasso/woocommerce-extension/milestone/4)

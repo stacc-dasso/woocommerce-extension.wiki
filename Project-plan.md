@@ -103,6 +103,9 @@ A task is done when it reaches the development branch and the customer has revie
 ### Iteration 4
 * Meetings with the client (Everyone, 2h each)
 * [Internal accceptance testing](https://github.com/stacc-dasso/woocommerce-extension/issues/49) (Everyone, 15h each)
+* [General refactoring](https://github.com/stacc-dasso/woocommerce-extension/issues/68) (Everyone, 2h each)
+* [Logging improvements](https://github.com/stacc-dasso/woocommerce-extension/issues/66) (Everyone, 2h each)
+* [Better error handling](https://github.com/stacc-dasso/woocommerce-extension/issues/67) (Lauri, 5h each)
 * Comprehensive testing
   * Unit tests (Everyone, 5h each)
   * [Selenium tests](https://github.com/stacc-dasso/woocommerce-extension/issues/47) (Stiivo, 8h)

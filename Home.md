@@ -33,7 +33,6 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * Continuous Integration:
   * [Travis CI](https://travis-ci.com/stacc-dasso/woocommerce-extension/branches)
   * Automatically deployed to the WordPress installation set up on the Uni's VM
-* [Requirements (anything to change here?)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases)
 * [Scope](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-plan#iteration-4)
   * [Iteration 4 tasks](https://github.com/stacc-dasso/woocommerce-extension/milestone/4)
 * [Release notes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-3)

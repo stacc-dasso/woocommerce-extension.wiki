@@ -29,3 +29,4 @@
 14. The user pays for the item.
 15. The purchase event is caught and sent to STACC.
 ![](https://i.imgur.com/yKlsxJM.png)
+> (that last picture is just illustrative, didn't have anything to test paying at the moment, thats why the prices wont match)

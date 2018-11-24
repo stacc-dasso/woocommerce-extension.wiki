@@ -148,3 +148,25 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | MTAT email | Arvutiteaduse instituudi(MTAT) email on ics@ut.ee. | Correct |
 | Narva kolledži email | Narva kolledži(SVNC) email on college@narva.ut.ee. | Correct |
 | BBBB email | Kahjuks ma ei saanud teist aru. | Correct |
+
+## University-specific questions
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Mis on moodul? | Moodul on õppekava eesmärkidest lähtuvalt moodustatud õppeainete rühm. Moodulid võivad olla kohustuslikud või valitavad. Ka kohustusliku mooduli sees võib olla valitavaid õppeaineid | Correct |
+| Kes on rektor? | Kahjuks ma ei saanud teist aru. | None of the “who” questions work. |
+| Mis on EAP? | Kahjuks ma ei saanud teist aru. | Expected an explanation of what an EAP is, got a message telling me the bot did not understand the question. |
+| Tartu Ülikooli ajalugu | Kahjuks ma ei saanud teist aru. | Expected information on the history of the university, got a message telling me the bot did not understand the question. |
+
+## Other things you can say
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Tere! | Ära ehmata! Hommikust sullegi! | Correct |
+| Kes sa oled? | Mina olen sõbralik Õis2 bot. Mina aitan sul saada vastust küsimustele, mis sind vaevavad. | Correct |
+| Mis sa oled? | Mina olen sõbralik Õis2 bot. Mina aitan sul saada vastust küsimustele, mis sind vaevavad. | Correct |
+| Moodle link | Moodle asub aadressil https://moodle.ut.ee/ | Correct |
+| õisi link | Tartu ülikooli ÕIS asub aadressil https://www.is.ut.ee/pls/ois_sso/tere.tulemast | Correct |
+| Estri link | Ester asub aadressil https://www.ester.ee/ | Correct |
+| Pealehe link | Kahjuks ma ei saanud teist aru. | Expected a link to the university’s main page, got a message informing me that my question was not understood. |
+| Courses link | Kahjuks ma ei saanud teist aru. | Expected a link to the ICS courses page, got a message informing me that my question was not understood. |

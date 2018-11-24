@@ -107,18 +107,35 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | Mobiilirakenduste loomine hindamine | Aine Mobiilirakenduste loomine(MTAT.03.262) hindamine on Eristav (A, B, C, D, E, F, mi).<br>Lõpphinne:<br>The course will be graded based on -<br>Active participation - 5 %<br>Homeworks - 20%<br>Home Assignments - 75%<br>Võlgnevuste likvideerimine:<br>If the deadlines are missed for submitting any of the tasks, one can submit them until a week later, loosing 20% points (graded for 80%) or till the end of the course loosing 50% (graded for 50%).<br>Aine Mobiilirakenduste loomine(SVNC.00.057) hindamine on Mitteeristav (arv, m.arv, mi) | Correct |
 | asdasd hindamine | Kahjuks ma ei saanud teist aru. | Correct |
 
+## Questions regarding the university's structural units
 
-
-| Input  | Output | Comments  |
-| ------------- | ------------- | ------------- |
-| Content Cell | Content Cell | Content Cell |
-| Content Cell | Content Cell | Content Cell |
-| Content Cell | Content Cell | Content Cell |
-| Content Cell | Content Cell | Content Cell |
+### Codes
 
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
-| Content Cell | Content Cell | Content Cell |
+| Mis on LOFY? | Antud koodi kasutab struktuuriüksus: Tartu Ülikooli füüsika instituut. | Correct |
+| Mis on BBBB? | Kahjuks ma ei saanud teist aru. | Correct|
+| Mis on Tartu ülikooli füüsika instituut? | Antud koodi kasutab struktuuriüksus: Tartu Ülikooli füüsika instituut. | Name of institute treated as code, not sure if intentional. |
+
+### Websites
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| AR veebileht | Selle struktuuriüksuse veebileht asub aadressil http://www.med.ut.ee/ | Correct |
+| BBB veebileht | Kahjuks ma ei saanud teist aru. | Correct |
+
+### Phone numbers
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| P2TC telefon | Tartu ülikooli türi kolledži(P2TC) telefoni number on (+372) 384 9163. | Correct |
+| BBB telefon | Kahjuks ma ei saanud teist aru. | Correct |
+
+### Addresses
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Kus on Tartu ülikooli füüsika instituut? | Tartu ülikooli füüsika instituudi(LOFY) aadress on Ravila 14c, Tartu<br>Tartu ülikooli füüsika instituudi(P1FY) aadress on Riia 142, Tartu<br>Füüsika instituudi(LTFY) aadress on W. Ostwaldi tn 1, Tartu linn. | Correct |
 | Content Cell | Content Cell | Content Cell |
 | Content Cell | Content Cell | Content Cell |
 | Content Cell | Content Cell | Content Cell |

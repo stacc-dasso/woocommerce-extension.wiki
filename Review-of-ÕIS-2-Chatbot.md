@@ -29,3 +29,12 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 # Installation Test
 
 # Acceptance Test
+
+## Questions regarding courses
+
+### Credits
+
+| Input | Output | Comments |
+| ------------- | ------------- | | ------------- |
+| Mitu EAPd on MTAT.03.262?  | Mulle tundub, et sa tahtsid küsida infot struktuuriüksuse kohta. Struktuuriüksuse kohta saad küsida kodulehte, telefoninumbrit, asukohta ja emaili. Palun täpsusta!  | |  |
+| Content Cell  | Content Cell  | |  |

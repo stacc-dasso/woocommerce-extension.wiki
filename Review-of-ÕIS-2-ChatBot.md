@@ -1,6 +1,6 @@
 # Code Review
 ## Bugs
-* langprocessing.questions.Courses.CourseQuestions.__init__():
+* langprocessing.questions.Courses.CourseQuestions.``__init__``():
   * typo in possibleTopics: "eelduaineid" (should it be "eeldusaineid"?)
 
 ## Duplicates

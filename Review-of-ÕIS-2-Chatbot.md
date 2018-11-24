@@ -27,6 +27,11 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
   * [TODO statements](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/Courses.py#L8) without corresponding issues in the Issue Tracker.
 
 # Installation Test
+* Everything works as expected. Took me ~15min to get everything installed and running.
+* Maybe include some commands how to install additional frameworks like:
+  * ``pip install Django==2.1.3``
+  * ``pip install djangorestframework``
+  * ``py manage.py runserver``
 
 # Acceptance Test
 

@@ -36,5 +36,5 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 
 | Input | Output | Comments |
 | ------------- | ------------- | ------------- |
-| Mitu EAPd on MTAT.03.262? | Mulle tundub, et sa tahtsid küsida infot struktuuriüksuse kohta. Struktuuriüksuse kohta saad küsida kodulehte, telefoninumbrit, asukohta ja emaili. Palun täpsusta! |  |
+| Mitu EAPd on MTAT.03.262? | Mulle tundub, et sa tahtsid küsida infot struktuuriüksuse kohta. Struktuuriüksuse kohta saad küsida kodulehte, telefoninumbrit, asukohta ja emaili. Palun täpsusta! | It would be more convenient if you could ask about courses by their code. Currently, codes can only be used to ask about structural units. |
 | Content Cell  | Content Cell |  |

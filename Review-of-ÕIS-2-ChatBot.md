@@ -17,13 +17,13 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 * ``questions.HelpCommand.HelpCommand.answer()``:
   * Inconsistent language of strings. Variable [``result``](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/HelpCommand.py#L20) uses both English and Estonian.
 * Inconsistencies in how the bot refers to itself in [``questions.WhoAreYou``](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/WhoAreYou.py#L12) and [``questions.HelpCommand``](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/HelpCommand.py#L20).
-* Inconsistent ``.py`` file naming: ``langprocessing.questions`` uses CamelCase, while the rest of the project uses mixedCase.
-* Inconsistent class naming: class ``chatbot()`` uses lowercase and has redundant parentheses unlike the rest of the of the project, which uses CamelCase and have no parentheses.
+* Inconsistent ``.py`` file naming: [``langprocessing.questions``](https://github.com/Terminaator/chatbot/tree/master/langprocessing/questions) uses CamelCase, while the rest of the project uses mixedCase.
+* Inconsistent class naming: class [``chatbot()``](https://github.com/Terminaator/chatbot/blob/master/langprocessing/chatbot.py#L6) uses lowercase and has redundant parentheses unlike the rest of the of the project, which uses CamelCase and have no parentheses.
 
 
 ## Other notes
 * ``langprocessing.questions.Courses.CourseQuestions.__init__()``:
-  * TODO statements without corresponding issues in the Issue Tracker.
+  * [TODO statements](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/Courses.py#L8) without corresponding issues in the Issue Tracker.
 
 # Installation Test
 

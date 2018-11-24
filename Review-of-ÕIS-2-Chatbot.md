@@ -96,9 +96,8 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
 | Kes on mobiilirakenduste loomise õppejõud? | Aine Mobiilirakenduste loomine(MTAT.03.262) vastutav õppejõud on Satish Narayana Srirama.<br>Teised õppejõud on Jakob Mass<br>Aine Mobiilirakenduste loomine(SVNC.00.057) vastutav õppejõud on Andre Sääsk.  | Correct |
-| 1. Tarkvaraprojekt<br>2. õppejõud | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| 1. Tarkvaraprojekt<br>2. õppejõud | 1. Mulle tundub, et sa tahtsid küsida infot kursuse kohta. Kursuse kohta saad küsida eelduaineid, eapde arvu, ainekoodi, õpetamiskeelt, kodulehte, õppejõude, kirjeldust, eesmärki ja hindamist.<br>Palun täpsusta!<br>2. Aine Tarkvaraprojekt(LTAT.05.005) vastutav õppejõud on Marlon Gerardo Dumas Menjivar.<br>Teised õppejõud on Jaanus Jaggo, Mykhailo Dorokhov | Correct |
+| asdasd õppejõud | Kahjuks ma ei saanud teist aru. | Correct |
 
 
 

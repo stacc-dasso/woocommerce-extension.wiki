@@ -140,3 +140,11 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | Kus on Tartu ülikooli füüsika instituut? | Tartu ülikooli füüsika instituudi(LOFY) aadress on Ravila 14c, Tartu<br>Tartu ülikooli füüsika instituudi(P1FY) aadress on Riia 142, Tartu<br>Füüsika instituudi(LTFY) aadress on W. Ostwaldi tn 1, Tartu linn. | Correct |
 | Mis on MTAT aadress? | Arvutiteaduse instituudi(MTAT) aadress on J. Liivi 2, Tartu. | Correct |
 | Mis on BBBB aadress? | Kahjuks ma ei saanud teist aru. | Correct |
+
+### E-mail addresses
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| MTAT email | Arvutiteaduse instituudi(MTAT) email on ics@ut.ee. | Correct |
+| Narva kolledži email | Narva kolledži(SVNC) email on college@narva.ut.ee. | Correct |
+| BBBB email | Kahjuks ma ei saanud teist aru. | Correct |

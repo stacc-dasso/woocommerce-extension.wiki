@@ -122,6 +122,7 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
 | AR veebileht | Selle struktuuriüksuse veebileht asub aadressil http://www.med.ut.ee/ | Correct |
+| Mis on arvutiteaduse instituudi veebileht? | Selle struktuuriüksuse veebileht asub aadressil http://www.cs.ut.ee | Correct |
 | BBB veebileht | Kahjuks ma ei saanud teist aru. | Correct |
 
 ### Phone numbers
@@ -129,6 +130,7 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
 | P2TC telefon | Tartu ülikooli türi kolledži(P2TC) telefoni number on (+372) 384 9163. | Correct |
+| Mis on arvutiteaduse instituudi telefon? | Arvutiteaduse instituudi(MTAT) telefoni number on (+372) 737 5468<br>Arvutiteaduse instituudi(LTAT) telefoni number on (+372) 737 5445. | Correct |
 | BBB telefon | Kahjuks ma ei saanud teist aru. | Correct |
 
 ### Addresses

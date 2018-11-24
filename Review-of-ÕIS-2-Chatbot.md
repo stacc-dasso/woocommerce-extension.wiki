@@ -81,8 +81,25 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | ------------- | ------------- | ------------- |
 | Tehisintellekt eesmärkidest | Aine Tehisintellekt(LTAT.01.003) eesmärk:<br>Kuidas saab automaatselt tuvastada, kas pildi peal olev inimene on Jaak Vilo? Millised algoritmid juhivad tolmuimeja rooboteid ja isesõitvaid autosid? Kas inimkeelt saab modelleerida kasutades suurt hulka tekste internetist?<br><br>Kursuse eesmärk on tutvuda tehisintellektiga, ning mõnede selle valdkonna harudega nagu masinõpe, loomuliku keele töötlus, pilditöötlus, jt. Tutvuda saab nii teoreetilise küljega (probleemid, lahendused, algoritmid), kui ka praktiliselt, lahendades tehisintellekti ülesandeid praktikumites ning kodutöö jooksul. | Correct |
 | Mobiilirakenduste loomine eesmärgid | Aine Mobiilirakenduste loomine(MTAT.03.262) eesmärk:<br>Eesmärgiks on anda sissejuhatav ülevaade mobiilirakenduste loomise protsessist. Tutvustatakse rakenduste loomist tuntud Google Android platvormil. Antakse ülevaade headest mobiilirakenduse disainimise printsiipidest parema kasutusmugavuse loomiseks. Kursuses käsitletakse ka sensorite ning värkvõrgu tehnoloogiaid. Lisaks annab kursus ülevaate teadustöödest mobiili- ning pilvearvutuste valdkonnas.<br>Aine Mobiilirakenduste loomine(SVNC.00.057) eesmärk:<br>Eesmärgiks on anda ülevaade mobiilirakenduste loomise protsessist. Tutvustatakse rakenduste loomist platvormil Google Android. Antakse ülevaade headest mobiilirakenduse disainimise printsiipidest parema kasutusmugavuse loomiseks ning nende turustamise võimalustest. | Correct |
+| asdasd eesmärgid | Kahjuks ma ei saanud teist aru. | Correct |
+
+### Course websites
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Mis on tarkvaraprojektidesse veebilehtedelt? | Aine Tarkvaraprojekt(LTAT.05.005) veebileht on https://courses.cs.ut.ee/ | Expected https://courses.cs.ut.ee/2017/tvp/fall (since all of their data seems to be for that semester), got https://courses.cs.ut.ee/ |
+| Tehisintellekti leht  | Aine Tehisintellekt(LTAT.01.003) veebileht on http://courses.cs.ut.ee/2017/ai/fall | Correct |
+| asdasd veebileht | Kahjuks ma ei saanud teist aru. | Correct |
+
+### Lecturers
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Kes on mobiilirakenduste loomise õppejõud? | Aine Mobiilirakenduste loomine(MTAT.03.262) vastutav õppejõud on Satish Narayana Srirama.<br>Teised õppejõud on Jakob Mass<br>Aine Mobiilirakenduste loomine(SVNC.00.057) vastutav õppejõud on Andre Sääsk.  | Correct |
+| 1. Tarkvaraprojekt<br>2. õppejõud | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
+
 
 
 | Input  | Output | Comments  |

@@ -99,11 +99,26 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | 1. Tarkvaraprojekt<br>2. õppejõud | 1. Mulle tundub, et sa tahtsid küsida infot kursuse kohta. Kursuse kohta saad küsida eelduaineid, eapde arvu, ainekoodi, õpetamiskeelt, kodulehte, õppejõude, kirjeldust, eesmärki ja hindamist.<br>Palun täpsusta!<br>2. Aine Tarkvaraprojekt(LTAT.05.005) vastutav õppejõud on Marlon Gerardo Dumas Menjivar.<br>Teised õppejõud on Jaanus Jaggo, Mykhailo Dorokhov | Correct |
 | asdasd õppejõud | Kahjuks ma ei saanud teist aru. | Correct |
 
+### Grading
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Kuidas on tehisintellektis hindamine korraldatud? | Aine Tehisintellekt(LTAT.01.003) hindamine on Eristav (A, B, C, D, E, F, mi).<br>Lõpphinne:<br>Koduülesanded (kuni 49 punkti) + loengute küsimused (kuni 15 punkti) + eksam (kuni 34 punkti) + tagasiside (1 punkt) + boonuspunktid<br>Võlgnevuste likvideerimine:<br>Loengute küsimuste vastusi ootame loengule järgneva päeva 10:00'ni, hilinemisega kuni 7 päeva saab pooled punktid kätte, pärast ei saa.<br><br>Kodu- ja boonusülesannete lahendusi saab samuti esitada kuni 7 päeva hiljem poolte punktide eest, hiljem ei saa.<br><br>Tagantjärgi saab esitada vastuseid või lahendusi ainult siis, kui õigeaegset esitamist takistasid tervislikud põhjused, ning ainult kui meid on sellest enne originaaltähtaega informeeritud. | Correct |
+| Mobiilirakenduste loomine hindamine | Aine Mobiilirakenduste loomine(MTAT.03.262) hindamine on Eristav (A, B, C, D, E, F, mi).<br>Lõpphinne:<br>The course will be graded based on -<br>Active participation - 5 %<br>Homeworks - 20%<br>Home Assignments - 75%<br>Võlgnevuste likvideerimine:<br>If the deadlines are missed for submitting any of the tasks, one can submit them until a week later, loosing 20% points (graded for 80%) or till the end of the course loosing 50% (graded for 50%).<br>Aine Mobiilirakenduste loomine(SVNC.00.057) hindamine on Mitteeristav (arv, m.arv, mi) | Correct |
+| asdasd hindamine | Kahjuks ma ei saanud teist aru. | Correct |
+
 
 
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |
+| Content Cell | Content Cell | Content Cell |

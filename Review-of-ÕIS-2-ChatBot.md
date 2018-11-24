@@ -12,7 +12,7 @@
 https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase_in_function_names.html)
 
 ## Inconsistencies
-* Inconsistent usage of 'EAP'. Used are 'eap' and 'EAP'.
+* Inconsistent usage of 'EAP'. Used are ['eap'](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/Courses.py#L9) and ['EAP'](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/answers/whatAnswers.py#L10).
 * Inconsistent usage of 'EAPde'. Used are ['eap'de'](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/HelpCommand.py#L15) and ['eapde'](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/Courses.py#L9), correct would be 'EAP-de'
 * ``questions.HelpCommand.HelpCommand.answer()``:
   * Inconsistent language of strings. Variable [``result``](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/HelpCommand.py#L20) uses both English and Estonian.

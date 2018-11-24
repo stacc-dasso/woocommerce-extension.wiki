@@ -79,7 +79,7 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
+| Tehisintellekt eesmärkidest | Aine Tehisintellekt(LTAT.01.003) eesmärk:<br>Kuidas saab automaatselt tuvastada, kas pildi peal olev inimene on Jaak Vilo? Millised algoritmid juhivad tolmuimeja rooboteid ja isesõitvaid autosid? Kas inimkeelt saab modelleerida kasutades suurt hulka tekste internetist?<br><br>Kursuse eesmärk on tutvuda tehisintellektiga, ning mõnede selle valdkonna harudega nagu masinõpe, loomuliku keele töötlus, pilditöötlus, jt. Tutvuda saab nii teoreetilise küljega (probleemid, lahendused, algoritmid), kui ka praktiliselt, lahendades tehisintellekti ülesandeid praktikumites ning kodutöö jooksul. | Correct |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |

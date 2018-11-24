@@ -72,10 +72,10 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
 | Mobiilirakenduste loomine kirjeldus | Aine Mobiilirakenduste loomine(MTAT.03.262) kirjeldus:<br>Aines kaetakse järgmised teemad: Mobiilirakendused, Kasutajaliidesed, arendus Android platvormil, asukohapõhised teenused, mobiilne pilv, värkvõrk (asjade internet)<br>Aine Mobiilirakenduste loomine(SVNC.00.057) kirjeldus:<br>Aines kaetakse järgmised teemad: Mobiilirakendused, Kasutajaliidesed, arendus Android platvormil, asukohapõhised teenused, mobiilne pilv, mobiilsete rakenduste turustamine. | Correct |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| Tarkvaraprojekt kirjeldus | Aine Tarkvaraprojekt(LTAT.05.005) kirjeldus:<br>Tarkvara arendustöö praktiline sooritamine rühmatööna.<br>Projekti koostamine annab õppijale ettekujutuse kaasaegsest tarkvara arenduse praktikast ja infrastruktuurist, sealhulgas iteratiivsest arendusest, versiooni kontrollist, ühisplaneerimisest, automaattestimisest ja pidevast integratsioonist. Õppijad koostavad tarkvara reaalsele kliendile arvestades reaalseid nõudeid. Õppija ülesandeks on täpsustada nõudeid, luua plaan ja realiseerida vastav tarkvara. Töö tulemusi kontrollitakse nii kursuse juhendajate kui ka klientide poolt. Kursus koosneb loengutest, individuaalsetest konsultatsioonidest, meeskondade koosolekutest ja meeskonnatööst. | Correct |
+| asdasd kirjeldus | Kahjuks ma ei saanud teist aru. | Correct |
 
+### Course objectives
 
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |

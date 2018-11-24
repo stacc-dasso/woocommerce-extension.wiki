@@ -1,7 +1,7 @@
 # Code Review
 ## Bugs
 * ``langprocessing.questions.Courses.CourseQuestions.__init__()``:
-  * typo in ``possibleTopics``: "eelduaineid" (should it be "eeldusaineid"?)
+  * [typo in ``possibleTopics``](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/Courses.py#L9): "eelduaineid" (should it be "eeldusaineid"?)
 
 ## Duplicates
 * ``langprocessing.questions.Courses.synthezieWord()`` is a duplicate with ``langprocessing.questions.StructureUnits.synthezieWord()``

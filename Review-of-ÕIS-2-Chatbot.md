@@ -36,7 +36,7 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 
 | Input | Output | Comments |
 | ------------- | ------------- | ------------- |
-| Mitu EAPd on MTAT.03.262? | Mulle tundub, et sa tahtsid küsida infot struktuuriüksuse kohta. Struktuuriüksuse kohta saad küsida kodulehte, telefoninumbrit, asukohta ja emaili. Palun täpsusta! | It would be more convenient if you could ask about courses by their code. Currently, codes can only be used to ask about structural units. |
+| Mitu EAPd on MTAT.03.262? | Mulle tundub, et sa tahtsid küsida infot struktuuriüksuse kohta. Struktuuriüksuse kohta saad küsida kodulehte, telefoninumbrit, asukohta ja emaili. <br>Palun täpsusta! | It would be more convenient if you could ask about courses by their code. Currently, codes can only be used to ask about structural units. |
 | Mitu EAPd on aine Mobiilirakenduste loomine?  | Selle nimega on 2 erinevat kursust. MTAT.03.262 mille maht on 3 eap ja SVNC.00.057 mille maht on 4 eap. | Correct |
 | Mitu EAPd Eestikeelne kommunikatsioon arvutiteaduses?  | Kursuse Eestikeelne kommunikatsioon arvutiteaduses maht on 3 eap | Correct |
 | Mitu EAPd asdasdasd?  | Kahjuks ma ei saanud teist aru | Correct |
@@ -55,7 +55,7 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | ------------- | ------------- | ------------- |
 | Veebirakenduste loomine eeldusained | Selle nimega on 2 erinevat kursust. Kursuse LTAT.05.004 eeldusaine on LTAT.03.003 "Objektorienteeritud programmeerimine" või MTAT.03.130 "Objektorienteeritud programmeerimine" Kursusel P2NC.01.094 eeldusained puuduvad. | Correct |
 | Mis on aine Tehisintellekt eeldusained? | Selle kursuse eeldusaine on LTAT.03.005 "Algoritmid ja andmestruktuurid" või LTAT.01.006 "Eesti keele töötlus Pythonis". | Correct |
-| Mobiilirakenduste loomine eel | Mulle tundub, et sa tahtsid küsida infot kursuse kohta. Kursuse kohta saad küsida eelduaineid, eapde arvu, ainekoodi, õpetamiskeelt, kodulehte, õppejõude, kirjeldust, eesmärki ja hindamist. Palun täpsusta! | Typo in the word “eeldusaineid”, otherwise correct. |
+| Mobiilirakenduste loomine eel | Mulle tundub, et sa tahtsid küsida infot kursuse kohta. Kursuse kohta saad küsida eelduaineid, eapde arvu, ainekoodi, õpetamiskeelt, kodulehte, õppejõude, kirjeldust, eesmärki ja hindamist. <br>Palun täpsusta! | Typo in the word “eeldusaineid”, otherwise correct. |
 | Mobiilirakenduste loomine eeldus | Selle nimega on 2 erinevat kursust. Kursusel MTAT.03.262 eeldusained puuduvad Kursusel SVNC.00.057 eeldusained puuduvad. | Correct |
 | asdasd eeldusained | Kahjuks ma ei saanud teist aru. | Correct |
 

@@ -65,14 +65,13 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | ------------- | ------------- | ------------- |
 | Tehisintellekt keel  | Aine Tehisintellekt(LTAT.01.003) on eesti keeles.  | Correct  |
 | Mobiilirakenduste loomine keel  | Aine Mobiilirakenduste loomine(MTAT.03.262) on inglise keeles<br>Aine Mobiilirakenduste loomine(SVNC.00.057) on eesti keeles. | Correct  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| asdasd keel | Kahjuks ma ei saanud teist aru. | Correct |
 
-
+### Course description
 
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  | Content Cell  |
+| Mobiilirakenduste loomine kirjeldus | Aine Mobiilirakenduste loomine(MTAT.03.262) kirjeldus:<br>Aines kaetakse järgmised teemad: Mobiilirakendused, Kasutajaliidesed, arendus Android platvormil, asukohapõhised teenused, mobiilne pilv, värkvõrk (asjade internet)<br>Aine Mobiilirakenduste loomine(SVNC.00.057) kirjeldus:<br>Aines kaetakse järgmised teemad: Mobiilirakendused, Kasutajaliidesed, arendus Android platvormil, asukohapõhised teenused, mobiilne pilv, mobiilsete rakenduste turustamine. | Correct |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  | Content Cell  |

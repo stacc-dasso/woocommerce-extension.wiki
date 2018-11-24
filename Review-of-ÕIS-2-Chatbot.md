@@ -58,3 +58,38 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | Mobiilirakenduste loomine eel | Mulle tundub, et sa tahtsid küsida infot kursuse kohta. Kursuse kohta saad küsida eelduaineid, eapde arvu, ainekoodi, õpetamiskeelt, kodulehte, õppejõude, kirjeldust, eesmärki ja hindamist. Palun täpsusta! | Typo in the word “eeldusaineid”, otherwise correct. |
 | Mobiilirakenduste loomine eeldus | Selle nimega on 2 erinevat kursust. Kursusel MTAT.03.262 eeldusained puuduvad Kursusel SVNC.00.057 eeldusained puuduvad. | Correct |
 | asdasd eeldusained | Kahjuks ma ei saanud teist aru. | Correct |
+
+### Language
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Tehisintellekt keel  | Aine Tehisintellekt(LTAT.01.003) on eesti keeles.  | Correct  |
+| Mobiilirakenduste loomine keel  | Aine Mobiilirakenduste loomine(MTAT.03.262) on inglise keeles
+Aine Mobiilirakenduste loomine(SVNC.00.057) on eesti keeles. | Correct  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+
+
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+
+
+| Input  | Output | Comments  |
+| ------------- | ------------- | ------------- |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |

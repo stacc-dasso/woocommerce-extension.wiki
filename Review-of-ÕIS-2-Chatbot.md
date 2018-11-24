@@ -136,6 +136,5 @@ https://docs.quantifiedcode.com/python-anti-patterns/readability/using_camelcase
 | Input  | Output | Comments  |
 | ------------- | ------------- | ------------- |
 | Kus on Tartu ülikooli füüsika instituut? | Tartu ülikooli füüsika instituudi(LOFY) aadress on Ravila 14c, Tartu<br>Tartu ülikooli füüsika instituudi(P1FY) aadress on Riia 142, Tartu<br>Füüsika instituudi(LTFY) aadress on W. Ostwaldi tn 1, Tartu linn. | Correct |
-| Content Cell | Content Cell | Content Cell |
-| Content Cell | Content Cell | Content Cell |
-| Content Cell | Content Cell | Content Cell |
+| Mis on MTAT aadress? | Arvutiteaduse instituudi(MTAT) aadress on J. Liivi 2, Tartu. | Correct |
+| Mis on BBBB aadress? | Kahjuks ma ei saanud teist aru. | Correct |

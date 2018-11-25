@@ -1,7 +1,7 @@
 This is the wiki for STACC's WooCommerce extension that connects STACC's recommendation system with the front end of webstores using WordPress + WooCommerce
 
 # Peer Review
-* [Review of ÕIS 2 Chatbot](https://github.com/stacc-dasso/woocommerce-extension/wiki/Review-of-%C3%95IS-2-Chatbot)
+* [Our review of ÕIS 2 Chatbot](https://github.com/stacc-dasso/woocommerce-extension/wiki/Review-of-%C3%95IS-2-Chatbot)
 
 # [Iteration 1](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-1)
 * [Project Vision](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-Vision)

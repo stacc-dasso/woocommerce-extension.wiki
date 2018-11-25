@@ -1,5 +1,6 @@
 # Code Review
-Review of [ÕIS 2 Chatbot](https://github.com/Terminaator/chatbot) done by us.
+This is a review of [ÕIS 2 Chatbot](https://github.com/Terminaator/chatbot).
+
 ## Bugs
 * ``questions.Courses.CourseQuestions.__init__()``:
   * [typo in ``possibleTopics``](https://github.com/Terminaator/chatbot/blob/master/langprocessing/questions/Courses.py#L9): "eelduaineid" (should it be "eeldusaineid"?)

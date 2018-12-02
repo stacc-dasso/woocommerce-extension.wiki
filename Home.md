@@ -23,7 +23,7 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * [Scope](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-plan#iteration-3)
   * [Iteration 3 tasks](https://github.com/stacc-dasso/woocommerce-extension/milestone/3)
   * [Iteration 4 tasks](https://github.com/stacc-dasso/woocommerce-extension/milestone/4)
-* [Release notes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-2)
+* [Release notes 0.2.0](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-2)
 * Collaboration infrastructure:
   * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
@@ -41,7 +41,7 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * Automatically deployed to the WordPress installation set up on the Uni's VM
 * [Scope](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-plan#iteration-4)
   * [Iteration 4 tasks](https://github.com/stacc-dasso/woocommerce-extension/milestone/4)
-* [Release notes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-3)
+* [Release notes 0.3.0](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-3)
 * Collaboration infrastructure:
   * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
@@ -62,7 +62,7 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   *
 * Non-functional requirements verification: ??
   *
-* [Release notes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-4)
+* [Release notes TBA](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-4)
 * Response to the peer-review
   * Havent recieved the review yet.
 * Collaboration infrastructure:

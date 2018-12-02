@@ -46,3 +46,25 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
   * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
+
+# [Iteration 4 (Still in progress)](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-4)
+* Application:
+  * [UC1 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC1))
+  * [UC2 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC2)) Automated tests:
+  * [User Events](https://github.com/stacc-dasso/woocommerce-extension/blob/master/tests/UserEventsCatchingTest.php)
+  * Do note that because of the nature of where and how we run the automated tests, the builds can fail if multiple builds are triggered at once by Travis.
+* Continuous Integration:
+  * [Travis CI](https://travis-ci.com/stacc-dasso/woocommerce-extension/branches)
+  * Automated Selenium tests using Steward, tests are executed on the demo server.
+  * Automatically deployed to the WordPress installation set up on the Uni's VM
+* Internal accceptance testing: ??
+  *
+* Non-functional requirements verification: ??
+  *
+* [Release notes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-3)
+* Response to the peer-review
+  * Havent recieved the review yet.
+* Collaboration infrastructure:
+  * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
+  * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
+  * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)

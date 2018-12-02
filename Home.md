@@ -50,7 +50,8 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 # [Iteration 4 (Still in progress)](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-4)
 * Application:
   * [UC1 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC1))
-  * [UC2 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC2)) * Automated tests:
+  * [UC2 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC2))
+* Automated tests:
   * [User Events](https://github.com/stacc-dasso/woocommerce-extension/blob/master/tests/UserEventsCatchingTest.php)
   * Do note that because of the nature of where and how we run the automated tests, the builds can fail if multiple builds are triggered at once by Travis.
 * Continuous Integration:

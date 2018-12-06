@@ -70,4 +70,4 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
   * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
 * Data flow diagram of our extension (Client's request)
-  *[Diagram](https://github.com/stacc-dasso/woocommerce-extension/wiki/Data-flow-diagram)
+  * [Diagram](https://github.com/stacc-dasso/woocommerce-extension/wiki/Data-flow-diagram)

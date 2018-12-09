@@ -62,7 +62,7 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   *
 * Non-functional requirements verification: ??
   *
-* [Release notes TBA](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-4)
+* [Release notes 1.0.0](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-4)
 * Response to the peer-review
   * Havent recieved the review yet.
 * Collaboration infrastructure:

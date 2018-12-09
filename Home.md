@@ -2,8 +2,8 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 
 # Peer Review
 * [Our review of ÕIS 2 Chatbot](https://github.com/stacc-dasso/woocommerce-extension/wiki/Review-of-%C3%95IS-2-Chatbot)
-* [Peer review of our Stacc's WooCommerce extension](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Peer-Review)
-  * [Response to the peer-review](https://github.com/stacc-dasso/woocommerce-extension/wiki/Peer-review-response)
+* [Peer review of our project](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Peer-Review)
+  * [Response to the peer review](https://github.com/stacc-dasso/woocommerce-extension/wiki/Peer-review-response)
 
 # [Iteration 1](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-1)
 * [Project Vision](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-Vision)

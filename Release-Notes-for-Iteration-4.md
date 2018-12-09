@@ -1,12 +1,22 @@
 # STACC's WooCommerce Extension
-Version: TBA    Date: TBA
+Version: 1.0.0    Date: 10.12.2018
 ## New Features
-1. 
+1. Logging is now using threshold.
+2. The extension is able to display different products in multiple recommended boxes.
+3. The extension wont try to communicate with the API if credentials check has not succeeded.
+4. The extension is now using Session ID instead of User ID
+5. The extension is able to retrieve recommendations for non-logged users.
+
 ## Improvements
-**None.**
+1. The extension recommended products boxes are now more customizable
+2. Logging and error handling has been improved.
+3. Sending events is now non-blocking.
+
 ## Fixes
-**None.**
+1. Fixed running multiple Travis tests at once (Travis CI is now running only one concurrent job at once).
+
 ## Known Issues
 **None.**
+
 ## Needs To Be Improved
 **None.**

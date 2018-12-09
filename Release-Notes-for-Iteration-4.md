@@ -7,6 +7,7 @@ Version: 1.0.0    Date: 10.12.2018
 4. The extension wont try to communicate with the API if credentials check has not succeeded.
 5. The extension is now using Session ID instead of User ID
 6. The extension is able to retrieve recommendations for non-logged users.
+7. Added endpoints to our extension that start logging and product syncing
 
 ## Improvements
 1. The extension recommended products boxes are now more customizable

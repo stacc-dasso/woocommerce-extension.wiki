@@ -55,6 +55,8 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [UC2 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC2))
 * Automated tests:
   * [User Events](https://github.com/stacc-dasso/woocommerce-extension/blob/master/tests/UserEventsCatchingTest.php)
+  * [Admin Panel]()
+  * [Recommender Box]()
 * Continuous Integration:
   * [Travis CI](https://travis-ci.com/stacc-dasso/woocommerce-extension/branches)
   * Automated Selenium tests using Steward, tests are executed on the demo server.

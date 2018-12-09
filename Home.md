@@ -61,7 +61,6 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * Automatically deployed to the WordPress installation set up on the Uni's VM
 * [Internal accceptance testing](https://github.com/stacc-dasso/woocommerce-extension/wiki/Internal-Acceptance-Testing)
 * [Non-functional requirements verification](https://github.com/stacc-dasso/woocommerce-extension/wiki/Non-functional-requirements-verification)
-  *
 * [Release notes 1.0.0](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-4)
 * Collaboration infrastructure:
   * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)

@@ -1,4 +1,5 @@
 # Internal Acceptance Testing
+Internal acceptance testing will test both of our [Use Cases](https://github.com/stacc-dasso/woocommerce-extension/wiki/Use-Cases).
 ## Use Case 1
 ### 1. I am on the front page of the shop, logged in as admin (Preconditions filled)
 

@@ -45,3 +45,12 @@
 ![](https://i.gyazo.com/75e9631e35745f4d67e110973539d7aa.png)
 * Data sent to the API:
 ![](https://i.gyazo.com/3c2f6ca2f92276030a85b59b55f44397.png)
+
+### Alternative Scenario Tests
+1. When API is Offline
+* No Recommender Box is present
+![](https://i.gyazo.com/24fdaa52ba8593de58bbdcf5e7129e49.png)
+* Logging that a Recommender Box didnt receive any products.
+![](https://i.gyazo.com/8cf606d6d305dfd194741fac4742fa18.png)
+
+## Use Case 2

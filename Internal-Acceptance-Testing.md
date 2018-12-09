@@ -54,11 +54,11 @@
 ![](https://i.gyazo.com/8cf606d6d305dfd194741fac4742fa18.png)
 
 ## Use Case 2
-* API Endpoints used
+* API Endpoints used  
 ![](https://i.gyazo.com/2da05453d1e120760557b0e63a96eacd.png)
-* Successful credential checking
+* Successful credential checking  
 ![](https://i.gyazo.com/cff1c59a847830292fcc9d810fc073b3.png)
-* Unsuccessful credential checking
+* Unsuccessful credential checking  
 ![](https://i.gyazo.com/79df0a539a267368448a4cc5ce8c212e.png)
-* API Offline
+* API Offline  
 ![](https://i.gyazo.com/04ea41d50bc52c3ec3c918598ce4adc8.png)

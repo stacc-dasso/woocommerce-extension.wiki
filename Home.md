@@ -59,9 +59,8 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [Travis CI](https://travis-ci.com/stacc-dasso/woocommerce-extension/branches)
   * Automated Selenium tests using Steward, tests are executed on the demo server.
   * Automatically deployed to the WordPress installation set up on the Uni's VM
-* Internal accceptance testing: ??
-  *
-* Non-functional requirements verification: ??
+* [Internal accceptance testing](https://github.com/stacc-dasso/woocommerce-extension/wiki/Internal-Acceptance-Testing?fbclid=IwAR1w6lOInG4o4T7NSb2CbSLDgWfMWpcDqC4xWyIX0G9c7jXPxDgIvcTIXmA)
+* [Non-functional requirements verification](https://github.com/stacc-dasso/woocommerce-extension/wiki/Non-functional-requirements-verification)
   *
 * [Release notes 1.0.0](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-4)
 * Collaboration infrastructure:

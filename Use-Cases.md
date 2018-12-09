@@ -20,7 +20,7 @@
 10. The extension catches the add-to-cart event and sends infromation to the STACC recommender system.
 11. The user proceeds to cart.
 12. The extension asks the STACC recommender system for a list of recommended products to display, based on the user's identificator and the identificator of the pages recommendation box.
-13. [The extension generates a box containing information on the products received from the STACC recommender system.](https://github.com/stacc-dasso/woocommerce-extension/wiki/UI-Mockup#checkout-recommender-box)
+13. The extension generates a box containing information on the products received from the STACC recommender system.
 14. The user proceeds to checkout.
 15. The user pays for the item.
 16. The purchase event is caught and sent to STACC.

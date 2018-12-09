@@ -62,6 +62,7 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * [Internal accceptance testing](https://github.com/stacc-dasso/woocommerce-extension/wiki/Internal-Acceptance-Testing)
 * [Non-functional requirements verification](https://github.com/stacc-dasso/woocommerce-extension/wiki/Non-functional-requirements-verification)
 * [Release notes 1.0.0](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-4)
+* [Peer Review](https://github.com/stacc-dasso/woocommerce-extension/wiki#peer-review) 
 * Collaboration infrastructure:
   * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)

@@ -3,6 +3,9 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 # Peer Review
 * [Our review of ÕIS 2 Chatbot](https://github.com/stacc-dasso/woocommerce-extension/wiki/Review-of-%C3%95IS-2-Chatbot)
 
+* [Peer review of our Stacc's WooCommerce extension](https://github.com/stacc-dasso/Javascript-Adapter/wiki/Peer-Review)
+* [Response to the peer-review](https://github.com/stacc-dasso/woocommerce-extension/wiki/Peer-review-response)
+
 # [Iteration 1](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-1)
 * [Project Vision](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-Vision)
 * [Functional Requirements](https://github.com/stacc-dasso/woocommerce-extension/wiki/Functional-Requirements)
@@ -63,8 +66,6 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
 * Non-functional requirements verification: ??
   *
 * [Release notes 1.0.0](https://github.com/stacc-dasso/woocommerce-extension/wiki/Release-Notes-for-Iteration-4)
-* Response to the peer-review
-  * Havent recieved the review yet.
 * Collaboration infrastructure:
   * [Commits](https://github.com/stacc-dasso/woocommerce-extension/commits/dev)
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)

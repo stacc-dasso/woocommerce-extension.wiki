@@ -1,14 +1,16 @@
 # Internal Acceptance Testing
 ## Use Case 1
-1. I am on the front page of the shop, logged in as admin (Preconditions filled)
-1. Front page Recommender Box case:
+### 1. I am on the front page of the shop, logged in as admin (Preconditions filled)
+
+### 1. Front page Recommender Box case
 * This is the settings for the Front Page Recommender Box
 ![](https://i.gyazo.com/7593f3de0833c0611717032e918a3959.png)
 * The data received from the API (Notice that the block_id's match):
 ![](https://i.gyazo.com/25a0efa7e55cef122c2cc863fa1b2d05.png)
 * Box on the Front Page (The recommendations give by the API are preset IDs 10 and 11):
 ![](https://i.gyazo.com/07a038a8ad082a5c233a4f9fb6f5b864.png)
-1. Clicked on a product I liked from the Recommender Box(Big Beanie) (Product View catching):
+
+### 1. Clicked on a product I liked from the Recommender Box(Big Beanie) (Product View catching)
 * URL of the product (ID is 10):
 ![](https://i.gyazo.com/84b63780af45ceaa91f663e634e9738e.png)
 * Info about the product that the API received:
@@ -21,12 +23,14 @@
 ![](https://i.gyazo.com/7a199c80da7a4ac517801b6ed6ef1324.png)
 * Recommendation Box in the Product View:
 ![](https://i.gyazo.com/81340d6ee2eac237f8635662eaf3192e.png)
-1. Added Big Beanie to cart (Add to Cart catching):
+
+### 1. Added Big Beanie to cart (Add to Cart catching)
 * Prompt that I have added the product to cart:
 ![](https://i.gyazo.com/103cd6ccf1cf161d8a9bab8ffefaff27.png)
 * Data about the object that was sent to API:
 ![](https://i.gyazo.com/b16c8dbae1b1a73ea537d36e4cf0b0ac.png)
-1. Went to see my cart:
+
+### 1. Went to see my cart
 * My cart:
 ![](https://i.gyazo.com/33e2b8f9e7931702ee53ad1c18812d0b.png)
 * Cart box settings:
@@ -35,3 +39,9 @@
 ![](https://i.gyazo.com/608588572fe7f836219b790acdafe520.png)
 * Cart Box:
 ![](https://i.gyazo.com/db96efa506afe826f426c851001ca19f.png)
+
+### 1. Proceeding to checkout
+* After payment:
+![](https://i.gyazo.com/75e9631e35745f4d67e110973539d7aa.png)
+* Data sent to the API:
+![](https://i.gyazo.com/3c2f6ca2f92276030a85b59b55f44397.png)

@@ -15,5 +15,7 @@
 
   ![](https://i.gyazo.com/47a488d9e6c86ab8866b1293ba6bedb4.png)
 
+  ![](https://i.gyazo.com/bc41c50b22346336012e9c656485c2eb.png)
+
 * When there's a problem with receiving products the recommendations box wont show up at all and the shop works as usual.
 

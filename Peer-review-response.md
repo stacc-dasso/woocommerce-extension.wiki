@@ -1,8 +1,10 @@
 ## Code Review
 That's good to hear.
 ## Installation
-All releases already have ready to install zip archives. Just download and Add New -> Upload Plugin through WordPress.  
-We have since updated (thanks to the review) the description of the installation process in the [**ReadMe**](https://github.com/stacc-dasso/woocommerce-extension/blob/master/README.md#installing) as well.  
+All releases already have ready to install zip archives. Just download and Add New -> Upload Plugin through WordPress.
+  
+We have since updated (thanks to the review) the description of the installation process in the [**ReadMe**](https://github.com/stacc-dasso/woocommerce-extension/blob/master/README.md#installing) as well.
+  
 For the development branch we don't think a script is necessary. The only next step would be in production, where the plugin could be installable straight through WordPress.
 
 Image that shows the Upload Plugin feature of WordPress:

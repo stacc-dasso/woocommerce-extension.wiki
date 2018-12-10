@@ -18,8 +18,8 @@ Version: 1.0.0    Date: 10.12.2018
 1. Fixed running multiple Travis tests at once (Travis CI is now running only one concurrent job at once).
 
 ## Known Issues
-1. The real API is always giving us an empty list for recommendations (We are waiting on STACC to see what's going on inside their API, because our extension gets an OK for everything we send towards the API)
-We still use the Mockup API on our Demo Site with the recommendations being:  
+1. The real API is always giving us an empty list for recommendations (We are waiting on STACC to see what's going on inside their API, because our extension gets an OK for everything we send towards the API).  
+Because of this we still use the Mockup API on our Demo Site with the recommendations being:  
 ![](https://i.gyazo.com/44bf3567471b1e218d444aa660065943.png)
 
 ## Needs To Be Improved

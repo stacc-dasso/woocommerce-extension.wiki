@@ -16,4 +16,4 @@ Also, our extension uses a modification of the WooCommerce logger and all logs c
 
 However, this information was not written down anywhere. Details regarding logging can now be found [here.](https://github.com/stacc-dasso/woocommerce-extension/blob/dev/README.md)
 
-For recording any activity you could have used your own API and API logs just for testing purposes. Or just ask the plugin authors for the mock API.
+Our extension requires a working API that must have the correct credentials, the version you checked was still a very heavy beta, where the "Product Syncing" message and such were just dummy messages if I remember correctly. It's rather strange that it didn't do any communication with the outside, as we have not seen that before nor have been able to reproduce it.

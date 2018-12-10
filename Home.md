@@ -49,7 +49,7 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [All Meeting Minutes](https://github.com/stacc-dasso/woocommerce-extension/wiki/Meeting-minutes)
   * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
 
-# [Iteration 4 (Still in progress)](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-4)
+# [Iteration 4](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-4)
 Since the real API is always giving us an empty list for recommendations we still use the Mockup API on our Demo Site with the recommendations being ([ISSUE](https://github.com/stacc-dasso/woocommerce-extension/issues/98)):  
 ![](https://i.gyazo.com/44bf3567471b1e218d444aa660065943.png)
 * Application:

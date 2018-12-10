@@ -50,7 +50,7 @@ This is the wiki for STACC's WooCommerce extension that connects STACC's recomme
   * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
 
 # [Iteration 4 (Still in progress)](https://github.com/stacc-dasso/woocommerce-extension/tree/Iteration-4)
-Since there are problems with getting recommendations from the real API, we still use the Mockup API on our Demo Site with the recommendations being:  
+Since the real API is always giving us an empty list for recommendations we still use the Mockup API on our Demo Site with the recommendations being:  
 ![](https://i.gyazo.com/44bf3567471b1e218d444aa660065943.png)
 * Application:
   * [UC1 Guide](https://github.com/stacc-dasso/woocommerce-extension/wiki/Application-Functionality-Walkthrough-(UC1))

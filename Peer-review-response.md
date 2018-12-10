@@ -10,7 +10,7 @@ With a fresh WordPress install, you have to enable the default log:
 
 `define( 'WP_DEBUG_LOG', true );`
 
-Also, our extension is using a modification of the WooCommerce logger and all logs can be accessed from the admin panel:
+Also, our extension uses a modification of the WooCommerce logger and all logs can be accessed from the admin panel:
 
 `Woocommerce -> Status -> Logs` or from `wordpress\wp-content\uploads\wc-logs`
 

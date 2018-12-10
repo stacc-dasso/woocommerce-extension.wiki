@@ -16,4 +16,4 @@ Also, our extension uses a modification of the WooCommerce logger and all logs c
 
 However, this information was not written down anywhere. Details regarding logging can now be found [here.](https://github.com/stacc-dasso/woocommerce-extension/blob/dev/README.md)
 
-Our extension requires a working API that must have the correct credentials, the version you checked was still a very early beta, where the "Product Syncing" message and such were just dummy messages if I remember correctly. It's rather strange that it didn't do any communication with the outside, as we have not seen that before nor have been able to reproduce it.
+Our extension requires a working API that must have the correct credentials, the version you checked was still a very early beta, where the "Product Syncing" message and such were just dummy messages if I remember correctly. It's rather strange that it didn't do any communication with the outside, as we have neither seen nor been able to reproduce it.

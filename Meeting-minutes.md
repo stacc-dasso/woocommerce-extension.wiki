@@ -2,3 +2,5 @@
 * [Second meeting (21.09.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Second-meeting-minutes#second-meeting-21092018)
 * [Third meeting (11.10.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/Third-meeting-minutes)
 * [Fourth meeting (23.10.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/fourth-meeting-minutes)
+* [Fifth meeting (21.11.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/fifth-meeting-minutes)
+* [Sixth meeting (07.12.2018)](https://github.com/stacc-dasso/woocommerce-extension/wiki/sixth-meeting-minutes)

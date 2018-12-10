@@ -1,7 +1,7 @@
 ## Code Review
 That's good to hear.
 ## Installation
-All releases already have ready to install zip archives. Just download and Add New -> Upload Plugin through WordPress. For the development branch we don't think a script is necessary.
+All releases already have ready to install zip archives. Just download and Add New -> Upload Plugin through WordPress. For the development branch we don't think a script is necessary. The only next step would be in production, where the plugin could be installable straight through WordPress.
 
 Image that shows the Upload Plugin feature of WordPress:
 ![](https://i.gyazo.com/26a30225f5e45c349fbc0ab8ef0bfb9e.png)

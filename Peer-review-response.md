@@ -14,6 +14,6 @@ Also, our extension uses a modification of the WooCommerce logger and all logs c
 
 `Woocommerce -> Status -> Logs` or from `wordpress\wp-content\uploads\wc-logs`
 
-Details regarding logging can also be found [here.](https://github.com/stacc-dasso/woocommerce-extension/blob/dev/README.md)
+However, this information was not written down anywhere. Details regarding logging can now be found [here.](https://github.com/stacc-dasso/woocommerce-extension/blob/dev/README.md)
 
 For recording any activity you could have used your own API and API logs just for testing purposes. Or just ask the plugin authors for the mock API.

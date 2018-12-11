@@ -1,5 +1,3 @@
-# ******TESTING WITH STACC SO DEMO SERVER'S RECOMMENDATIONS AREN'T WORKING!******
-
 This is the wiki for STACC's WooCommerce extension that connects STACC's recommendation system with the front end of webstores using WordPress + WooCommerce
 
 # Peer Review

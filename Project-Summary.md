@@ -1,5 +1,12 @@
 # Lifecycle
 ## Progress Evaluation
+### Requirements and initial paperwork (Iteration 1)
+
+### Initial barebones extension (Iteration 2)
+
+### Mock API version (Iteration 3)
+
+### QoL and preparations for the real API (Iteration 4)
 
 ## Changes that should've been done
 

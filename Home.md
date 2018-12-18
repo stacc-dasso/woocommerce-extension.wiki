@@ -73,3 +73,5 @@ Since the real API is always giving us an empty list for recommendations we stil
   * [Issue Tracker](https://github.com/stacc-dasso/woocommerce-extension/issues)
 * Data flow diagram of our extension (Client's request)
   * [Diagram](https://github.com/stacc-dasso/woocommerce-extension/wiki/Data-flow-diagram)
+
+# [Project Summary](https://github.com/stacc-dasso/woocommerce-extension/wiki/Project-Summary)
